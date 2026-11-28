@@ -1,0 +1,515 @@
+
+/* Main page */
+
+.ai-chat-page {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 35px 24px 50px;
+    color: rgb(38, 54, 82);
+    text-align: left;
+}
+
+/* Header */
+
+.ai-chat-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.ai-chat-eyebrow {
+    color: rgb(65, 115, 190);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.ai-chat-header h1 {
+    margin: 12px 0;
+    color: rgb(90, 131, 192);
+    font-size: 32px;
+}
+
+.ai-chat-subtitle {
+    color: rgb(115, 125, 145);
+    font-size: 15px;
+}
+
+/* Settings */
+
+.ai-chat-settings {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 22px;
+}
+
+.ai-setting {
+    flex: 1;
+    min-width: 0;
+}
+
+.ai-setting label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.ai-setting select {
+    box-sizing: border-box;
+    width: 100%;
+    height: 46px;
+    padding: 0 13px;
+    border: 1px solid rgb(210, 225, 245);
+    border-radius: 10px;
+    background: rgb(255, 255, 255);
+    color: rgb(38, 54, 82);
+    font-size: 14px;
+    cursor: pointer;
+}
+
+/* Chat window */
+
+.ai-chat-box {
+    box-sizing: border-box;
+    width: 100%;
+    height: 520px;
+    min-height: 520px;
+    max-height: 520px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    border: 1px solid rgb(220, 230, 245);
+    border-radius: 16px;
+    background: rgb(255, 255, 255);
+    box-shadow: 0 5px 20px rgba(45, 85, 145, 0.08);
+}
+
+/* Messages */
+
+.ai-chat-messages {
+    box-sizing: border-box;
+    flex: 1 1 0;
+    min-height: 0;
+    width: 100%;
+    padding: 24px;
+    overflow-x: hidden;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    scroll-behavior: smooth;
+}
+
+.ai-chat-welcome {
+    flex: 1;
+    min-height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 25px;
+    color: rgb(115, 130, 155);
+}
+
+.ai-chat-welcome h2 {
+    margin-bottom: 8px;
+    color: rgb(38, 54, 82);
+    font-size: 21px;
+}
+
+.ai-chat-welcome p {
+    max-width: 420px;
+    line-height: 1.6;
+}
+
+.ai-message {
+    box-sizing: border-box;
+    width: fit-content;
+    max-width: 75%;
+    padding: 12px 16px;
+    margin-bottom: 16px;
+    border-radius: 14px;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+.ai-message span {
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.ai-message p {
+    margin: 6px 0 0;
+    white-space: pre-wrap;
+}
+
+.user-message {
+    align-self: flex-end;
+    background: rgb(230, 240, 255);
+}
+
+.bot-message {
+    align-self: flex-start;
+    background: rgb(242, 247, 255);
+}
+
+.ai-status {
+    flex-shrink: 0;
+    padding: 8px;
+    color: rgb(80, 115, 165);
+    font-size: 14px;
+}
+
+.ai-error {
+    flex-shrink: 0;
+    padding: 10px;
+    color: rgb(190, 65, 65);
+    font-size: 14px;
+}
+
+.ai-error button {
+    padding: 8px 13px;
+    border: none;
+    border-radius: 8px;
+    background: rgb(65, 115, 190);
+    color: rgb(255, 255, 255);
+    cursor: pointer;
+}
+
+/* Message input */
+
+.ai-chat-input {
+    box-sizing: border-box;
+    width: 100%;
+    height: 82px;
+    min-height: 82px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 18px;
+    border-top: 1px solid rgb(220, 230, 245);
+    background: rgb(255, 255, 255);
+}
+
+.ai-chat-input input {
+    box-sizing: border-box;
+    flex: 1;
+    min-width: 0;
+    height: 46px;
+    padding: 12px 15px;
+    border: 1px solid rgb(210, 225, 245);
+    border-radius: 10px;
+    font-size: 15px;
+}
+
+.ai-chat-input button {
+    height: 46px;
+    padding: 0 24px;
+    border: none;
+    border-radius: 10px;
+    background: rgb(65, 115, 190);
+    color: rgb(255, 255, 255);
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.ai-chat-input button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.ai-chat-top {
+    height: 45px;
+    min-height: 45px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding: 0 15px;
+    border-bottom: 1px solid rgb(220, 230, 245);
+}
+
+.new-chat-icon {
+    width: 30px;
+    height: 30px;
+    border: none;
+    border-radius: 8px;
+    background: rgb(65, 115, 190);
+    color: white;
+    font-size: 23px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.new-chat-icon:hover {
+    background: rgb(48, 94, 160);
+}
+
+.new-chat-icon:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+html[data-theme="dark"] .ai-chat-top {
+    border-bottom-color: rgb(58, 75, 103);
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+    .ai-chat-page {
+        padding: 25px 8px 40px;
+    }
+
+    .ai-chat-header h1 {
+        font-size: 25px;
+    }
+
+    .ai-chat-settings {
+        flex-direction: column;
+        gap: 14px;
+    }
+
+    .ai-chat-box {
+        height: 520px;
+        min-height: 520px;
+        max-height: 520px;
+    }
+
+    .ai-chat-messages {
+        padding: 16px;
+    }
+
+    .ai-message {
+        max-width: 90%;
+    }
+
+    .ai-chat-input {
+        padding: 10px;
+        gap: 8px;
+    }
+
+    .ai-chat-input button {
+        padding: 0 15px;
+    }
+}
+
+/* =================================
+   DARK MODE
+================================= */
+
+html[data-theme="dark"] .ai-chat-page {
+    color: rgb(225, 234, 248);
+}
+
+html[data-theme="dark"] .ai-chat-eyebrow {
+    color: rgb(130, 175, 255);
+}
+
+html[data-theme="dark"] .ai-chat-header h1 {
+    color: rgb(225, 235, 255);
+}
+
+html[data-theme="dark"] .ai-chat-subtitle {
+    color: rgb(190, 203, 224);
+}
+
+html[data-theme="dark"] .ai-setting label {
+    color: rgb(225, 234, 248);
+}
+
+html[data-theme="dark"] .ai-setting select {
+    background: rgb(34, 46, 67);
+    color: rgb(240, 244, 252);
+    border-color: rgb(58, 75, 103);
+}
+
+html[data-theme="dark"] .ai-chat-box {
+    background: rgb(29, 41, 61);
+    border-color: rgb(58, 75, 103);
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+}
+
+html[data-theme="dark"] .ai-chat-welcome {
+    color: rgb(190, 203, 224);
+}
+
+html[data-theme="dark"] .ai-chat-welcome h2 {
+    color: rgb(240, 244, 252);
+}
+
+html[data-theme="dark"] .user-message {
+    background: rgb(43, 67, 105);
+    color: rgb(240, 244, 252);
+}
+
+html[data-theme="dark"] .bot-message {
+    background: rgb(34, 46, 67);
+    color: rgb(225, 234, 248);
+}
+
+html[data-theme="dark"] .ai-message span {
+    color: rgb(160, 195, 255);
+}
+
+html[data-theme="dark"] .ai-status {
+    color: rgb(160, 195, 255);
+}
+
+html[data-theme="dark"] .ai-error {
+    color: rgb(255, 145, 145);
+}
+
+html[data-theme="dark"] .ai-chat-input {
+    background: rgb(26, 36, 54);
+    border-top-color: rgb(58, 75, 103);
+}
+
+html[data-theme="dark"] .ai-chat-input input {
+    background: rgb(34, 46, 67);
+    color: rgb(240, 244, 252);
+    border-color: rgb(58, 75, 103);
+}
+
+html[data-theme="dark"] .ai-chat-input input::placeholder {
+    color: rgb(160, 175, 198);
+}
+
+
+/* Custom dropdowns - matching Practice page */
+
+.ai-custom-dropdown {
+    position: relative;
+    width: 100%;
+}
+
+.ai-dropdown-button {
+    box-sizing: border-box;
+    width: 100%;
+    height: 46px;
+    padding: 13px;
+    border: 1px solid rgb(220, 230, 245);
+    border-radius: 10px;
+    background: rgb(255, 255, 255);
+    color: rgb(38, 54, 82);
+    font-size: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    text-align: left;
+}
+
+.ai-dropdown-arrow {
+    font-size: 17px;
+    color: rgb(65, 115, 190);
+}
+
+.ai-dropdown-menu {
+    position: absolute;
+    top: calc(100% + 6px);
+    left: 0;
+    width: 100%;
+    max-height: 220px;
+    overflow-y: auto;
+    padding: 5px;
+    background: rgb(255, 255, 255);
+    border: 1px solid rgb(220, 230, 245);
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(38, 54, 82, 0.12);
+    z-index: 20;
+}
+
+.ai-dropdown-option {
+    display: block;
+    width: 100%;
+    padding: 11px 12px;
+    border: none;
+    border-radius: 8px;
+    background: transparent;
+    color: rgb(38, 54, 82);
+    font-size: 14px;
+    text-align: left;
+    cursor: pointer;
+}
+
+.ai-dropdown-option:hover {
+    background: rgb(239, 246, 255);
+}
+
+.ai-dropdown-option.selected {
+    background: rgb(216, 232, 255);
+    color: rgb(47, 111, 204);
+    font-weight: 600;
+}
+
+/* Dark mode */
+
+html[data-theme="dark"] .ai-dropdown-button,
+html[data-theme="dark"] .ai-dropdown-menu {
+    background: rgb(34, 46, 67);
+    color: rgb(240, 244, 252);
+    border-color: rgb(58, 75, 103);
+}
+
+html[data-theme="dark"] .ai-dropdown-arrow {
+    color: rgb(160, 195, 255);
+}
+
+html[data-theme="dark"] .ai-dropdown-option {
+    color: rgb(225, 234, 248);
+}
+
+html[data-theme="dark"] .ai-dropdown-option:hover,
+html[data-theme="dark"] .ai-dropdown-option.selected {
+    background: rgb(43, 67, 105);
+    color: rgb(160, 195, 255);
+}
+
+/* Voice recording button */
+.ai-chat-input .ai-mic-button {
+    width: 44px;
+    min-width: 44px;
+    height: 44px;
+    padding: 0;
+    margin: 0 8px;
+    border: 1px solid rgb(200, 220, 248);
+    border-radius: 10px;
+    background: rgb(239, 246, 255);
+    color: rgb(47, 111, 204);
+    font-size: 19px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.ai-chat-input .ai-mic-button:hover {
+    background: rgb(216, 232, 255);
+}
+
+.ai-chat-input .ai-mic-button.recording {
+    background: rgb(255, 230, 230);
+    border-color: rgb(240, 170, 170);
+    color: rgb(190, 55, 55);
+}
+
+.ai-chat-input .ai-mic-button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* Dark mode */
+html[data-theme="dark"] .ai-chat-input .ai-mic-button {
+    background: rgb(43, 67, 105);
+    border-color: rgb(75, 105, 150);
+    color: rgb(180, 210, 255);
+}
+
+html[data-theme="dark"] .ai-chat-input .ai-mic-button.recording {
+    background: rgb(95, 43, 52);
+    border-color: rgb(145, 70, 80);
+    color: rgb(255, 180, 180);
+}

@@ -1,0 +1,155 @@
+
+.saved-words-page {
+  padding: 40px 8%;
+}
+
+.saved-back-button {
+  background: transparent;
+  border: none;
+  color: rgb(47, 111, 204);
+  font-size: 15px;
+  cursor: pointer;
+  margin-bottom: 30px;
+}
+
+.saved-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.saved-header > p:first-child {
+  color: rgb(47, 111, 204);
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.saved-header h1 {
+  color: rgb(38, 54, 82);
+  margin: 27px 0;
+}
+
+.empty-saved {
+  text-align: center;
+  padding: 50px 20px;
+  background: rgb(239, 246, 255);
+  border: 1px solid rgb(220, 230, 245);
+  border-radius: 16px;
+  color: rgb(38, 54, 82);
+}
+
+.saved-words-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 20px;
+}
+
+.saved-word-card {
+  background: rgb(255, 255, 255);
+  padding: 25px;
+  border-radius: 16px;
+  border: 1px solid rgb(220, 230, 245);
+  box-shadow: 0 4px 15px rgba(38, 54, 82, 0.08);
+}
+
+.saved-word-card > p:first-child {
+  color: rgb(47, 111, 204);
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.saved-word-card h2 {
+  font-size: 28px;
+  margin-bottom: 8px;
+  color: rgb(38, 54, 82);
+}
+
+.saved-word-card h3 {
+  color: rgb(91, 108, 132);
+  font-size: 14px;
+  font-weight: normal;
+}
+
+.saved-meaning {
+  margin: 15px 0;
+  color: rgb(38, 54, 82);
+}
+
+.saved-word-card button {
+  background: rgb(239, 246, 255);
+  color: rgb(47, 111, 204);
+  border: none;
+  border-radius: 8px;
+  padding: 9px 15px;
+  cursor: pointer;
+}
+
+.saved-word-card button:hover {
+  background: rgb(216, 232, 255);
+}
+
+.saved-back-button:focus-visible,
+.saved-word-card button:focus-visible {
+  outline: 3px solid rgb(47, 111, 204);
+  outline-offset: 3px;
+}
+
+
+/* =================================
+   DARK MODE - SAVED WORDS PAGE
+================================= */
+
+html[data-theme="dark"] .saved-back-button {
+    color: rgb(130, 175, 255);
+}
+
+html[data-theme="dark"] .saved-header > p:first-child {
+    color: rgb(130, 175, 255);
+}
+
+html[data-theme="dark"] .saved-header h1 {
+    color: rgb(240, 244, 252);
+}
+
+/* Empty saved words message */
+
+html[data-theme="dark"] .empty-saved {
+    background: rgb(29, 41, 61);
+    border-color: rgb(58, 75, 103);
+    color: rgb(225, 234, 248);
+}
+
+/* Saved word cards */
+
+html[data-theme="dark"] .saved-word-card {
+    background: rgb(29, 41, 61);
+    border-color: rgb(58, 75, 103);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+html[data-theme="dark"] .saved-word-card > p:first-child {
+    color: rgb(130, 175, 255);
+}
+
+html[data-theme="dark"] .saved-word-card h2 {
+    color: rgb(240, 244, 252);
+}
+
+html[data-theme="dark"] .saved-word-card h3 {
+    color: rgb(190, 203, 224);
+}
+
+html[data-theme="dark"] .saved-meaning {
+    color: rgb(225, 234, 248);
+}
+
+/* Remove button */
+
+html[data-theme="dark"] .saved-word-card button {
+    background: rgb(43, 67, 105);
+    color: rgb(160, 195, 255);
+}
+
+html[data-theme="dark"] .saved-word-card button:hover {
+    background: rgb(55, 85, 130);
+}

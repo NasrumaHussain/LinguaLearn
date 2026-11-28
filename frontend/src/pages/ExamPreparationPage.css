@@ -1,0 +1,1282 @@
+
+.exam-page {
+    width: 100%;
+    max-width: 1050px;
+    margin: 0 auto;
+    padding: 30px 24px 70px;
+    color: rgb(38, 54, 82);
+}
+
+.exam-back-button {
+    background: transparent;
+    border: none;
+    color: rgb(47, 111, 204);
+    font-size: 14px;
+    cursor: pointer;
+    margin-bottom: 30px;
+}
+
+.exam-header {
+    text-align: center;
+    margin-bottom: 38px;
+}
+
+.exam-header > p {
+    color: rgb(47, 111, 204);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.exam-header h1 {
+    margin: 10px 0;
+    color: rgb(30, 48, 75);
+    font-size: 34px;
+}
+
+.exam-header > span {
+    color: rgb(75, 94, 120);
+    font-size: 14px;
+}
+
+/* TEST CATEGORIES */
+
+.exam-category-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.exam-category-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    min-height: 270px;
+    padding: 30px;
+    border: 1px solid rgb(210, 225, 245);
+    border-radius: 18px;
+    text-align: left;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.exam-category-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 28px rgba(35, 75, 130, 0.12);
+}
+
+.reading-card {
+    background: linear-gradient(
+        135deg,
+        rgb(239, 246, 255),
+        rgb(221, 235, 255)
+    );
+}
+
+.writing-card {
+    background: linear-gradient(
+        135deg,
+        rgb(244, 247, 255),
+        rgb(225, 232, 250)
+    );
+}
+
+.exam-category-icon {
+    font-size: 37px;
+    margin-bottom: 20px;
+}
+
+.exam-category-card h2 {
+    margin: 0 0 10px;
+    color: rgb(30, 48, 75);
+    font-size: 23px;
+}
+
+.exam-category-card p {
+    margin: 0;
+    color: rgb(75, 94, 120);
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.exam-card-link {
+    margin-top: auto;
+    padding-top: 25px;
+    color: rgb(47, 111, 204);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+/* LANGUAGE SELECTION */
+
+.exam-language-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.exam-language-card {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 19px;
+    background: rgb(255, 255, 255);
+    border: 1px solid rgb(210, 222, 240);
+    border-radius: 13px;
+    color: rgb(38, 54, 82);
+    cursor: pointer;
+    text-align: left;
+    transition: border-color 0.2s, background 0.2s;
+}
+
+.exam-language-card:hover {
+    background: rgb(239, 246, 255);
+    border-color: rgb(100, 155, 220);
+}
+
+.exam-language-card > span:first-child {
+    font-size: 27px;
+}
+
+.exam-language-card strong {
+    flex: 1;
+    font-size: 14px;
+}
+
+.exam-language-arrow {
+    color: rgb(47, 111, 204);
+    font-size: 19px;
+}
+
+/* TEST LIST */
+
+.exam-test-list {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.exam-test-card {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 180px;
+    align-items: center;
+    gap: 25px;
+    min-height: 160px;
+    padding: 25px 28px;
+    background: rgb(255, 255, 255);
+    border: 1px solid rgb(210, 222, 240);
+    border-radius: 16px;
+    box-shadow: 0 4px 15px rgba(35, 75, 130, 0.05);
+}
+
+.exam-test-card > div {
+    min-width: 0;
+}
+
+.exam-test-card h2 {
+    margin: 12px 0 7px;
+    color: rgb(30, 48, 75);
+    font-size: 19px;
+}
+
+.exam-test-card p {
+    margin: 0;
+    color: rgb(75, 94, 120);
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.exam-test-tag {
+    display: inline-block;
+    padding: 6px 10px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.7px;
+}
+
+.free-tag {
+    background: rgb(225, 242, 235);
+    color: rgb(36, 119, 83);
+}
+
+.premium-tag {
+    background: rgb(255, 242, 213);
+    color: rgb(153, 105, 22);
+}
+
+.exam-test-card button {
+    width: 180px;
+    min-height: 43px;
+    padding: 12px 14px;
+    background: rgb(47, 111, 204);
+    border: none;
+    border-radius: 9px;
+    color: rgb(255, 255, 255);
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.exam-test-card button:hover {
+    background: rgb(35, 85, 165);
+}
+
+/* TEST PLACEHOLDER */
+
+.exam-test-placeholder {
+    max-width: 650px;
+    margin: 35px auto;
+    padding: 45px 25px;
+    background: rgb(239, 246, 255);
+    border: 1px solid rgb(210, 225, 245);
+    border-radius: 18px;
+    text-align: center;
+}
+
+.exam-test-placeholder > span {
+    font-size: 42px;
+}
+
+.exam-test-placeholder h1 {
+    color: rgb(30, 48, 75);
+    font-size: 28px;
+}
+
+.exam-test-placeholder h2 {
+    color: rgb(47, 111, 204);
+    font-size: 16px;
+}
+
+.exam-test-placeholder p {
+    color: rgb(75, 94, 120);
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.exam-placeholder-note {
+    margin-top: 22px;
+    font-size: 12px !important;
+}
+
+/* DARK MODE */
+
+html[data-theme="dark"] .exam-page {
+    color: rgb(235, 241, 252);
+}
+
+html[data-theme="dark"] .exam-header h1,
+html[data-theme="dark"] .exam-category-card h2,
+html[data-theme="dark"] .exam-test-card h2,
+html[data-theme="dark"] .exam-test-placeholder h1 {
+    color: rgb(240, 244, 252);
+}
+
+html[data-theme="dark"] .exam-header > span,
+html[data-theme="dark"] .exam-category-card p,
+html[data-theme="dark"] .exam-test-card p,
+html[data-theme="dark"] .exam-test-placeholder p {
+    color: rgb(183, 197, 218);
+}
+
+html[data-theme="dark"] .exam-header > p {
+    color: rgb(130, 190, 245);
+}
+
+html[data-theme="dark"] .reading-card,
+html[data-theme="dark"] .writing-card {
+    background: rgb(34, 46, 67);
+    border-color: rgb(58, 75, 103);
+}
+
+html[data-theme="dark"] .exam-language-card,
+html[data-theme="dark"] .exam-test-card {
+    background: rgb(29, 41, 61);
+    border-color: rgb(58, 75, 103);
+}
+
+html[data-theme="dark"] .exam-language-card {
+    color: rgb(240, 244, 252);
+}
+
+html[data-theme="dark"] .exam-language-card:hover {
+    background: rgb(39, 62, 99);
+    border-color: rgb(100, 155, 245);
+}
+
+html[data-theme="dark"] .exam-test-placeholder {
+    background: rgb(34, 46, 67);
+    border-color: rgb(58, 75, 103);
+}
+
+html[data-theme="dark"] .exam-test-placeholder h2 {
+    color: rgb(130, 190, 245);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 700px) {
+    .exam-category-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .exam-language-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .exam-test-card {
+    grid-template-columns: 1fr;
+    gap: 18px;
+
+    }
+
+    .exam-test-card button {
+        width: 100%;
+    }
+}
+
+@media (max-width: 450px) {
+    .exam-page {
+        padding: 25px 15px 50px;
+    }
+
+    .exam-header h1 {
+        font-size: 28px;
+    }
+
+    .exam-language-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .exam-category-card {
+        padding: 23px;
+    }
+}
+
+/* READING SAMPLE TEST */
+
+.reading-test {
+    max-width: 900px;
+    margin: 0 auto;
+    padding-bottom: 30px;
+}
+
+.reading-test-banner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 30px 35px;
+    background: linear-gradient(
+        120deg,
+        rgb(39, 101, 180),
+        rgb(91, 151, 218)
+    );
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(42, 91, 155, 0.16);
+    color: rgb(255, 255, 255);
+}
+
+.reading-test-banner p,
+.reading-questions-heading > div > p {
+    margin: 0 0 9px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.8px;
+}
+
+.reading-test-banner h1 {
+    margin: 0 0 9px;
+    font-size: 27px;
+}
+
+.reading-test-banner span {
+    font-size: 13px;
+    color: rgb(229, 240, 255);
+}
+
+.reading-banner-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 82px;
+    height: 82px;
+    flex-shrink: 0;
+    background: rgba(255, 255, 255, 0.17);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 22px;
+    font-size: 43px;
+}
+
+.reading-test-progress {
+    margin: 22px 0;
+    padding: 18px 22px;
+    background: rgb(245, 249, 255);
+    border: 1px solid rgb(218, 231, 248);
+    border-radius: 13px;
+}
+
+.reading-test-progress > div:first-child {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 12px;
+    color: rgb(57, 79, 110);
+    font-size: 12px;
+}
+
+.reading-test-progress strong {
+    color: rgb(47, 111, 204);
+}
+
+.reading-progress-track {
+    height: 8px;
+    overflow: hidden;
+    background: rgb(220, 231, 246);
+    border-radius: 20px;
+}
+
+.reading-progress-track > div {
+    height: 100%;
+    background: linear-gradient(
+        90deg,
+        rgb(47, 111, 204),
+        rgb(104, 164, 231)
+    );
+    border-radius: 20px;
+    transition: width 0.25s ease;
+}
+
+.reading-passage-card {
+    margin-bottom: 30px;
+    padding: 27px;
+    background: linear-gradient(
+        145deg,
+        rgb(245, 249, 255),
+        rgb(232, 241, 253)
+    );
+    border: 1px solid rgb(207, 224, 247);
+    border-radius: 17px;
+}
+
+.reading-section-heading {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    margin-bottom: 20px;
+}
+
+.reading-section-heading > span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 43px;
+    height: 43px;
+    background: rgb(216, 232, 253);
+    border-radius: 12px;
+    font-size: 23px;
+}
+
+.reading-section-heading h2 {
+    margin: 0 0 5px;
+    color: rgb(30, 57, 91);
+    font-size: 18px;
+}
+
+.reading-section-heading p {
+    margin: 0;
+    color: rgb(91, 111, 139);
+    font-size: 12px;
+}
+
+.reading-native-passage {
+    margin: 0;
+    color: rgb(36, 54, 79);
+    font-size: 20px;
+    line-height: 2;
+    font-weight: 500;
+}
+
+.reading-translation {
+    margin-top: 22px;
+    padding: 17px 19px;
+    background: rgba(255, 255, 255, 0.75);
+    border-left: 3px solid rgb(78, 137, 207);
+    border-radius: 8px;
+}
+
+.reading-translation strong {
+    color: rgb(47, 111, 204);
+    font-size: 12px;
+}
+
+.reading-translation p {
+    margin: 8px 0 0;
+    color: rgb(77, 96, 122);
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.reading-questions-heading {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 15px;
+    margin: 35px 0 18px;
+}
+
+.reading-questions-heading > div > p {
+    color: rgb(47, 111, 204);
+}
+
+.reading-questions-heading h2 {
+    margin: 0;
+    color: rgb(30, 48, 75);
+    font-size: 22px;
+}
+
+.reading-questions-heading > span {
+    padding: 7px 12px;
+    background: rgb(232, 241, 253);
+    border-radius: 20px;
+    color: rgb(47, 111, 204);
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.reading-question-list {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.reading-question-card {
+    padding: 24px;
+    background: rgb(255, 255, 255);
+    border: 1px solid rgb(215, 226, 242);
+    border-radius: 16px;
+    box-shadow: 0 5px 16px rgba(35, 75, 130, 0.05);
+}
+
+.reading-question-number {
+    display: inline-block;
+    padding: 6px 11px;
+    background: rgb(232, 241, 253);
+    border-radius: 20px;
+    color: rgb(47, 111, 204);
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.reading-question-card h3 {
+    margin: 17px 0 5px;
+    color: rgb(30, 48, 75);
+    font-size: 19px;
+    line-height: 1.6;
+}
+
+.reading-question-translation {
+    margin: 0 0 18px;
+    color: rgb(105, 121, 144);
+    font-size: 13px;
+}
+
+.reading-options {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.reading-option {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 0;
+    padding: 13px;
+    background: rgb(248, 250, 254);
+    border: 1px solid rgb(220, 229, 242);
+    border-radius: 11px;
+    color: rgb(38, 54, 82);
+    text-align: left;
+    cursor: pointer;
+    transition: background 0.2s, border-color 0.2s;
+}
+
+.reading-option:hover {
+    background: rgb(237, 245, 255);
+    border-color: rgb(115, 163, 220);
+}
+
+.reading-option.selected-option {
+    background: rgb(229, 241, 255);
+    border: 2px solid rgb(63, 125, 203);
+    padding: 12px;
+}
+
+.reading-option-letter {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 27px;
+    height: 27px;
+    flex-shrink: 0;
+    background: rgb(226, 236, 250);
+    border-radius: 50%;
+    color: rgb(47, 111, 204);
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.reading-option-text {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    min-width: 0;
+}
+
+.reading-option-text strong {
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+.reading-option-text small {
+    color: rgb(105, 121, 144);
+    font-size: 11px;
+}
+
+.reading-option-check {
+    margin-left: auto;
+    color: rgb(47, 111, 204);
+    font-weight: 700;
+}
+
+.reading-submit-area {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    margin-top: 25px;
+    padding: 20px 22px;
+    background: rgb(242, 247, 255);
+    border: 1px solid rgb(218, 231, 248);
+    border-radius: 13px;
+}
+
+.reading-submit-area p {
+    margin: 0;
+    color: rgb(78, 98, 126);
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.reading-submit-button {
+    padding: 13px 21px;
+    background: rgb(47, 111, 204);
+    border: none;
+    border-radius: 9px;
+    color: rgb(255, 255, 255);
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.reading-submit-button:hover:not(:disabled) {
+    background: rgb(35, 85, 165);
+}
+
+.reading-submit-button:disabled {
+    background: rgb(170, 188, 211);
+    cursor: not-allowed;
+}
+
+/* READING RESULTS */
+
+.reading-results {
+    padding: 35px 30px;
+    background: linear-gradient(
+        145deg,
+        rgb(245, 249, 255),
+        rgb(230, 240, 254)
+    );
+    border: 1px solid rgb(207, 224, 247);
+    border-radius: 20px;
+    text-align: center;
+}
+
+.reading-result-icon {
+    font-size: 48px;
+}
+
+.reading-result-label {
+    margin: 12px 0 7px;
+    color: rgb(47, 111, 204);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.reading-results h1 {
+    margin: 0 0 22px;
+    color: rgb(30, 48, 75);
+    font-size: 29px;
+}
+
+.reading-score-circle {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 145px;
+    height: 145px;
+    margin: 0 auto 20px;
+    background: rgb(255, 255, 255);
+    border: 8px solid rgb(117, 169, 228);
+    border-radius: 50%;
+    box-shadow: 0 5px 18px rgba(35, 85, 165, 0.12);
+}
+
+.reading-score-circle strong {
+    color: rgb(47, 111, 204);
+    font-size: 35px;
+}
+
+.reading-score-circle span {
+    color: rgb(100, 117, 142);
+    font-size: 11px;
+}
+
+.reading-results h2 {
+    color: rgb(35, 75, 130);
+    font-size: 20px;
+}
+
+.reading-result-description {
+    color: rgb(88, 106, 132);
+    font-size: 13px;
+}
+
+.reading-result-review {
+    max-width: 480px;
+    margin: 25px auto;
+    text-align: left;
+}
+
+.reading-review-item {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    margin-bottom: 10px;
+    padding: 13px 15px;
+    background: rgb(255, 255, 255);
+    border: 1px solid rgb(220, 231, 246);
+    border-radius: 10px;
+}
+
+.reading-review-item > span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 29px;
+    height: 29px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    font-weight: 700;
+}
+
+.review-correct {
+    background: rgb(224, 243, 234);
+    color: rgb(35, 133, 86);
+}
+
+.review-incorrect {
+    background: rgb(255, 231, 231);
+    color: rgb(190, 65, 65);
+}
+
+.reading-review-item strong {
+    color: rgb(38, 54, 82);
+    font-size: 13px;
+}
+
+.reading-review-item p {
+    margin: 4px 0 0;
+    color: rgb(100, 117, 142);
+    font-size: 12px;
+}
+
+.reading-result-actions {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.reading-result-actions button {
+    padding: 12px 18px;
+    background: rgb(47, 111, 204);
+    border: none;
+    border-radius: 9px;
+    color: rgb(255, 255, 255);
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.reading-result-actions button:last-child {
+    background: rgb(255, 255, 255);
+    border: 1px solid rgb(190, 211, 239);
+    color: rgb(47, 91, 148);
+}
+
+/* READING DARK MODE */
+
+html[data-theme="dark"] .reading-test-progress,
+html[data-theme="dark"] .reading-question-card,
+html[data-theme="dark"] .reading-review-item {
+    background: rgb(29, 41, 61);
+    border-color: rgb(58, 75, 103);
+}
+
+html[data-theme="dark"] .reading-test-progress > div:first-child,
+html[data-theme="dark"] .reading-question-card h3,
+html[data-theme="dark"] .reading-review-item strong {
+    color: rgb(230, 238, 250);
+}
+
+html[data-theme="dark"] .reading-passage-card,
+html[data-theme="dark"] .reading-results {
+    background: linear-gradient(
+        145deg,
+        rgb(34, 46, 67),
+        rgb(39, 54, 79)
+    );
+    border-color: rgb(58, 75, 103);
+}
+
+html[data-theme="dark"] .reading-section-heading h2,
+html[data-theme="dark"] .reading-native-passage,
+html[data-theme="dark"] .reading-results h1 {
+    color: rgb(235, 241, 252);
+}
+
+html[data-theme="dark"] .reading-section-heading p,
+html[data-theme="dark"] .reading-translation p,
+html[data-theme="dark"] .reading-question-translation,
+html[data-theme="dark"] .reading-result-description,
+html[data-theme="dark"] .reading-review-item p {
+    color: rgb(183, 197, 218);
+}
+
+html[data-theme="dark"] .reading-translation,
+html[data-theme="dark"] .reading-option,
+html[data-theme="dark"] .reading-score-circle,
+html[data-theme="dark"] .reading-result-actions button:last-child {
+    background: rgb(29, 41, 61);
+    border-color: rgb(58, 75, 103);
+}
+
+html[data-theme="dark"] .reading-option {
+    color: rgb(235, 241, 252);
+}
+
+html[data-theme="dark"] .reading-option:hover,
+html[data-theme="dark"] .reading-option.selected-option {
+    background: rgb(39, 62, 99);
+    border-color: rgb(105, 159, 230);
+}
+
+html[data-theme="dark"] .reading-option-text small,
+html[data-theme="dark"] .reading-score-circle span {
+    color: rgb(183, 197, 218);
+}
+
+html[data-theme="dark"] .reading-questions-heading h2,
+html[data-theme="dark"] .reading-results h2 {
+    color: rgb(220, 233, 252);
+}
+
+html[data-theme="dark"] .reading-submit-area {
+    background: rgb(34, 46, 67);
+    border-color: rgb(58, 75, 103);
+}
+
+html[data-theme="dark"] .reading-submit-area p {
+    color: rgb(183, 197, 218);
+}
+
+/* READING RESPONSIVE */
+
+@media (max-width: 650px) {
+    .reading-test-banner {
+        padding: 24px;
+    }
+
+    .reading-test-banner h1 {
+        font-size: 22px;
+    }
+
+    .reading-banner-icon {
+        width: 60px;
+        height: 60px;
+        font-size: 32px;
+    }
+
+    .reading-options {
+        grid-template-columns: 1fr;
+    }
+
+    .reading-submit-area {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .reading-submit-button {
+        width: 100%;
+    }
+
+    .reading-passage-card,
+    .reading-question-card {
+        padding: 20px;
+    }
+}
+
+@media (max-width: 420px) {
+    .reading-test-banner {
+        padding: 20px;
+    }
+
+    .reading-test-progress > div:first-child {
+        flex-direction: column;
+    }
+
+    .reading-questions-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .reading-results {
+        padding: 28px 17px;
+    }
+}
+
+/* Writing Sample Test */
+
+.writing-test {
+    width: 100%;
+    max-width: 950px;
+    margin: 30px auto 60px;
+    text-align: left;
+}
+
+.writing-test-banner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 32px;
+    border-radius: 20px;
+    background: linear-gradient(120deg, rgb(53, 103, 177), rgb(112, 153, 207));
+    color: white;
+    box-shadow: 0 10px 25px rgba(48, 91, 151, 0.16);
+}
+
+.writing-test-banner p {
+    margin: 0 0 10px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    color: rgb(224, 237, 255);
+}
+
+.writing-test-banner h1 {
+    margin: 0 0 9px;
+    font-size: 29px;
+}
+
+.writing-test-banner span {
+    color: rgb(231, 240, 255);
+}
+
+.writing-banner-icon {
+    font-size: 55px;
+    padding: 15px;
+    border-radius: 18px;
+    background: rgba(255, 255, 255, 0.16);
+}
+
+.writing-prompt-card,
+.writing-response-card {
+    margin-top: 24px;
+    padding: 28px;
+    border: 1px solid rgb(218, 230, 246);
+    border-radius: 18px;
+    background: rgb(255, 255, 255);
+    box-shadow: 0 6px 20px rgba(44, 83, 135, 0.06);
+}
+
+.writing-section-heading {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 22px;
+}
+
+.writing-section-heading > span {
+    display: grid;
+    place-items: center;
+    width: 46px;
+    height: 46px;
+    border-radius: 13px;
+    background: rgb(232, 241, 255);
+    font-size: 23px;
+}
+
+.writing-section-heading h2,
+.writing-response-heading h2 {
+    margin: 0 0 5px;
+    color: rgb(38, 54, 82);
+}
+
+.writing-section-heading p {
+    margin: 0;
+    color: rgb(112, 128, 151);
+    font-size: 14px;
+}
+
+.writing-native-prompt {
+    padding: 22px;
+    border-radius: 13px;
+    background: rgb(241, 246, 255);
+    color: rgb(38, 54, 82);
+    font-size: 19px;
+    line-height: 1.9;
+}
+
+.writing-translation {
+    margin-top: 18px;
+    padding: 16px 19px;
+    border-left: 4px solid rgb(103, 145, 204);
+    border-radius: 8px;
+    background: rgb(248, 250, 254);
+}
+
+.writing-translation strong {
+    color: rgb(62, 103, 163);
+    font-size: 13px;
+}
+
+.writing-translation p {
+    margin-bottom: 0;
+    color: rgb(91, 107, 130);
+    line-height: 1.7;
+}
+
+.writing-response-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 17px;
+}
+
+.writing-response-heading span {
+    padding: 7px 13px;
+    border-radius: 20px;
+    background: rgb(232, 241, 255);
+    color: rgb(57, 99, 160);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.writing-response-card textarea {
+    width: 100%;
+    min-height: 220px;
+    padding: 18px;
+    resize: vertical;
+    border: 1px solid rgb(202, 216, 236);
+    border-radius: 12px;
+    outline: none;
+    background: rgb(250, 252, 255);
+    color: rgb(38, 54, 82);
+    font-family: inherit;
+    font-size: 16px;
+    line-height: 1.8;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.writing-response-card textarea:focus {
+    border-color: rgb(83, 132, 199);
+    box-shadow: 0 0 0 3px rgba(83, 132, 199, 0.12);
+}
+
+.writing-response-note {
+    color: rgb(119, 133, 153);
+    font-size: 13px;
+}
+
+.writing-submit-button,
+.writing-result-actions button {
+    padding: 13px 23px;
+    border: none;
+    border-radius: 10px;
+    background: rgb(65, 115, 190);
+    color: white;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.2s;
+}
+
+.writing-submit-button {
+    margin-top: 12px;
+}
+
+.writing-submit-button:hover,
+.writing-result-actions button:hover {
+    background: rgb(43, 89, 158);
+    transform: translateY(-2px);
+}
+
+.writing-submit-button:disabled {
+    background: rgb(174, 190, 212);
+    cursor: not-allowed;
+    transform: none;
+}
+
+.writing-results {
+    padding: 45px 30px;
+    border: 1px solid rgb(218, 230, 246);
+    border-radius: 20px;
+    background: rgb(255, 255, 255);
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(44, 83, 135, 0.07);
+}
+
+.writing-result-icon {
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+
+.writing-result-label {
+    color: rgb(65, 115, 190);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.writing-results h1 {
+    color: rgb(38, 54, 82);
+}
+
+.writing-result-description,
+.writing-result-note {
+    color: rgb(112, 128, 151);
+    line-height: 1.7;
+}
+
+.writing-submitted-response {
+    margin: 28px auto;
+    padding: 22px;
+    max-width: 700px;
+    border-radius: 14px;
+    background: rgb(241, 246, 255);
+    text-align: left;
+}
+
+.writing-submitted-response h2 {
+    color: rgb(51, 91, 148);
+    font-size: 17px;
+}
+
+.writing-submitted-response p {
+    color: rgb(38, 54, 82);
+    line-height: 1.9;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.writing-submitted-response span {
+    color: rgb(91, 119, 157);
+    font-size: 13px;
+}
+
+.writing-result-actions {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+/* Dark mode */
+
+.dark-mode .writing-prompt-card,
+.dark-mode .writing-response-card,
+.dark-mode .writing-results {
+    background: rgb(35, 45, 62);
+    border-color: rgb(65, 82, 108);
+}
+
+.dark-mode .writing-section-heading h2,
+.dark-mode .writing-response-heading h2,
+.dark-mode .writing-results h1 {
+    color: rgb(231, 238, 249);
+}
+
+.dark-mode .writing-section-heading p,
+.dark-mode .writing-response-note,
+.dark-mode .writing-result-description,
+.dark-mode .writing-result-note {
+    color: rgb(177, 190, 210);
+}
+
+.dark-mode .writing-native-prompt,
+.dark-mode .writing-submitted-response {
+    background: rgb(45, 59, 80);
+    color: rgb(235, 241, 250);
+}
+
+.dark-mode .writing-translation {
+    background: rgb(42, 54, 73);
+    border-color: rgb(105, 148, 207);
+}
+
+.dark-mode .writing-translation p {
+    color: rgb(205, 216, 232);
+}
+
+.dark-mode .writing-response-card textarea {
+    background: rgb(29, 39, 55);
+    border-color: rgb(76, 94, 120);
+    color: rgb(235, 241, 250);
+}
+
+.dark-mode .writing-submitted-response h2,
+.dark-mode .writing-submitted-response p {
+    color: rgb(231, 238, 249);
+}
+
+@media (max-width: 600px) {
+    .writing-test-banner {
+        padding: 24px 20px;
+    }
+
+    .writing-test-banner h1 {
+        font-size: 23px;
+    }
+
+    .writing-banner-icon {
+        font-size: 38px;
+        padding: 10px;
+    }
+
+    .writing-prompt-card,
+    .writing-response-card {
+        padding: 20px;
+    }
+
+    .writing-results {
+        padding: 32px 18px;
+    }
+}

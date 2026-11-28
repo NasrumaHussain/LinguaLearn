@@ -1,0 +1,579 @@
+
+.writing-test-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 280px;
+    gap: 24px;
+    margin-top: 25px;
+    align-items: start;
+}
+
+.writing-task-area {
+    min-width: 0;
+}
+
+.writing-task-tabs {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+.writing-task-tab {
+    flex: 1;
+    min-height: 54px;
+    padding: 12px 18px;
+    border: 1px solid rgb(205, 219, 240);
+    border-radius: 12px;
+    background: rgb(245, 249, 255);
+    color: rgb(64, 87, 120);
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    transition: 0.2s ease;
+}
+
+.writing-task-tab:hover {
+    border-color: rgb(100, 145, 210);
+    background: rgb(235, 243, 255);
+}
+
+.writing-task-tab.active {
+    background: rgb(65, 115, 190);
+    border-color: rgb(65, 115, 190);
+    color: rgb(255, 255, 255);
+    box-shadow: 0 5px 14px rgba(65, 115, 190, 0.2);
+}
+
+.writing-task-complete {
+    width: 21px;
+    height: 21px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.22);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.writing-prompt-card,
+.writing-answer-card {
+    background: rgb(255, 255, 255);
+    border: 1px solid rgb(218, 228, 243);
+    border-radius: 17px;
+    padding: 25px;
+    margin-bottom: 20px;
+    box-shadow: 0 5px 18px rgba(49, 83, 133, 0.055);
+}
+
+.writing-prompt-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 18px;
+    color: rgb(76, 116, 177);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.writing-prompt-card h2 {
+    color: rgb(38, 59, 91);
+    font-size: 20px;
+    margin: 0 0 16px;
+}
+
+.writing-prompt-card > p {
+    color: rgb(48, 64, 88);
+    font-size: 17px;
+    line-height: 1.9;
+    margin: 0;
+    white-space: pre-wrap;
+}
+
+.writing-task-instruction {
+    margin-top: 20px;
+    padding: 13px 16px;
+    border-left: 4px solid rgb(105, 151, 211);
+    border-radius: 8px;
+    background: rgb(241, 247, 255);
+    color: rgb(67, 91, 125);
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.writing-word-target {
+    margin-top: 16px;
+    color: rgb(86, 111, 148);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.writing-answer-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 18px;
+}
+
+.writing-answer-heading h2 {
+    color: rgb(38, 59, 91);
+    font-size: 19px;
+    margin: 0 0 6px;
+}
+
+.writing-answer-heading p {
+    color: rgb(119, 135, 157);
+    font-size: 13px;
+    margin: 0;
+}
+
+.writing-word-counter {
+    min-width: 78px;
+    padding: 10px 13px;
+    border-radius: 12px;
+    background: rgb(237, 245, 255);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.writing-word-counter strong {
+    color: rgb(65, 115, 190);
+    font-size: 21px;
+}
+
+.writing-word-counter span {
+    color: rgb(100, 119, 148);
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.writing-answer-card textarea {
+    display: block;
+    width: 100%;
+    min-height: 290px;
+    resize: vertical;
+    box-sizing: border-box;
+    padding: 19px;
+    border: 1px solid rgb(204, 218, 238);
+    border-radius: 12px;
+    outline: none;
+    background: rgb(250, 252, 255);
+    color: rgb(38, 54, 82);
+    font-family: inherit;
+    font-size: 16px;
+    line-height: 1.9;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.writing-answer-card textarea:focus {
+    border-color: rgb(93, 139, 202);
+    box-shadow: 0 0 0 3px rgba(93, 139, 202, 0.12);
+}
+
+.writing-answer-card textarea::placeholder {
+    color: rgb(157, 169, 187);
+}
+
+.writing-save-note {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 13px;
+    color: rgb(92, 125, 164);
+    font-size: 12px;
+}
+
+.writing-save-note span {
+    color: rgb(54, 151, 117);
+    font-size: 15px;
+    font-weight: 800;
+}
+
+.writing-task-navigation {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.writing-task-navigation button {
+    min-height: 46px;
+    padding: 0 20px;
+    border: 1px solid rgb(195, 212, 237);
+    border-radius: 10px;
+    background: rgb(255, 255, 255);
+    color: rgb(65, 99, 148);
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.writing-task-navigation button:last-child {
+    background: rgb(65, 115, 190);
+    border-color: rgb(65, 115, 190);
+    color: rgb(255, 255, 255);
+}
+
+.writing-task-navigation button:hover:not(:disabled) {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(65, 115, 190, 0.15);
+}
+
+.writing-task-navigation button:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+}
+
+.writing-task-navigation .writing-submit-button {
+    background: rgb(48, 105, 177);
+    border-color: rgb(48, 105, 177);
+}
+
+.writing-task-sidebar {
+    position: sticky;
+    top: 20px;
+    padding: 22px;
+    border: 1px solid rgb(215, 227, 244);
+    border-radius: 16px;
+    background: rgb(247, 250, 255);
+}
+
+.writing-task-sidebar h3 {
+    margin: 0 0 7px;
+    color: rgb(38, 59, 91);
+    font-size: 17px;
+}
+
+.writing-task-sidebar > p {
+    margin: 0 0 20px;
+    color: rgb(116, 133, 157);
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.writing-sidebar-task {
+    width: 100%;
+    padding: 14px 12px;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    border: 1px solid rgb(218, 229, 244);
+    border-radius: 11px;
+    background: rgb(255, 255, 255);
+    color: rgb(61, 83, 116);
+    text-align: left;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.writing-sidebar-task.active {
+    border-color: rgb(104, 148, 207);
+    background: rgb(232, 241, 255);
+}
+
+.writing-sidebar-task > span:first-child {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.writing-sidebar-task strong {
+    font-size: 13px;
+}
+
+.writing-sidebar-task small {
+    color: rgb(119, 137, 162);
+    font-size: 11px;
+}
+
+.writing-sidebar-task > span:last-child {
+    color: rgb(57, 137, 108);
+    font-size: 18px;
+    font-weight: 800;
+}
+
+.writing-sidebar-total {
+    margin: 20px 0;
+    padding: 15px;
+    border-radius: 11px;
+    background: rgb(234, 242, 253);
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.writing-sidebar-total span {
+    color: rgb(94, 116, 148);
+    font-size: 12px;
+}
+
+.writing-sidebar-total strong {
+    color: rgb(54, 99, 164);
+    font-size: 23px;
+}
+
+.writing-task-sidebar .full-submit-button {
+    width: 100%;
+}
+
+.writing-result-summary {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    margin: 25px 0;
+}
+
+.writing-result-summary > div {
+    min-width: 125px;
+    padding: 18px;
+    border: 1px solid rgb(213, 226, 245);
+    border-radius: 13px;
+    background: rgb(242, 247, 255);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+}
+
+.writing-result-summary strong {
+    color: rgb(58, 105, 173);
+    font-size: 25px;
+}
+
+.writing-result-summary span {
+    color: rgb(103, 123, 153);
+    font-size: 12px;
+}
+
+.writing-result-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 28px;
+    text-align: left;
+}
+
+.writing-result-item {
+    padding: 22px;
+    border: 1px solid rgb(216, 228, 244);
+    border-radius: 14px;
+    background: rgb(249, 251, 255);
+}
+
+.writing-result-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+}
+
+.writing-result-heading h2 {
+    color: rgb(43, 66, 101);
+    font-size: 17px;
+    margin: 0;
+}
+
+.writing-result-heading span {
+    color: rgb(68, 111, 173);
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.writing-result-prompt {
+    margin: 16px 0;
+    color: rgb(77, 96, 125);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.writing-submitted-answer {
+    min-height: 100px;
+    padding: 17px;
+    border: 1px solid rgb(222, 231, 244);
+    border-radius: 10px;
+    background: rgb(255, 255, 255);
+    color: rgb(49, 65, 91);
+    font-size: 14px;
+    line-height: 1.9;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.dark .writing-task-tab,
+.dark .writing-prompt-card,
+.dark .writing-answer-card,
+.dark .writing-task-navigation button,
+.dark .writing-sidebar-task,
+.dark .writing-result-item,
+.dark .writing-submitted-answer {
+    background: rgb(35, 47, 66);
+    border-color: rgb(66, 83, 108);
+    color: rgb(222, 232, 247);
+}
+
+.dark .writing-task-tab.active {
+    background: rgb(65, 115, 190);
+    border-color: rgb(65, 115, 190);
+    color: rgb(255, 255, 255);
+}
+
+.dark .writing-prompt-card h2,
+.dark .writing-answer-heading h2,
+.dark .writing-task-sidebar h3,
+.dark .writing-result-heading h2 {
+    color: rgb(226, 236, 250);
+}
+
+.dark .writing-prompt-card > p,
+.dark .writing-submitted-answer {
+    color: rgb(220, 230, 245);
+}
+
+.dark .writing-task-instruction,
+.dark .writing-word-counter,
+.dark .writing-sidebar-total,
+.dark .writing-result-summary > div {
+    background: rgb(43, 60, 84);
+    border-color: rgb(66, 87, 116);
+}
+
+.dark .writing-task-instruction,
+.dark .writing-word-target,
+.dark .writing-answer-heading p,
+.dark .writing-task-sidebar > p,
+.dark .writing-sidebar-task small,
+.dark .writing-sidebar-total span,
+.dark .writing-result-prompt {
+    color: rgb(174, 192, 218);
+}
+
+.dark .writing-answer-card textarea {
+    background: rgb(27, 39, 57);
+    border-color: rgb(72, 91, 119);
+    color: rgb(235, 241, 250);
+}
+
+.dark .writing-answer-card textarea::placeholder {
+    color: rgb(145, 160, 184);
+}
+
+.dark .writing-word-counter strong,
+.dark .writing-sidebar-total strong,
+.dark .writing-result-summary strong {
+    color: rgb(147, 184, 235);
+}
+
+@media (max-width: 900px) {
+    .writing-test-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .writing-task-sidebar {
+        position: static;
+    }
+}
+
+@media (max-width: 600px) {
+    .writing-prompt-card,
+    .writing-answer-card {
+        padding: 18px;
+    }
+
+    .writing-task-tabs {
+        gap: 8px;
+    }
+
+    .writing-task-tab {
+        padding: 11px 8px;
+        font-size: 12px;
+    }
+
+    .writing-answer-heading {
+        align-items: flex-start;
+    }
+
+    .writing-answer-card textarea {
+        min-height: 240px;
+        font-size: 15px;
+    }
+
+    .writing-task-navigation button {
+        padding: 0 12px;
+        font-size: 12px;
+    }
+
+    .writing-result-summary {
+        gap: 9px;
+    }
+
+    .writing-result-summary > div {
+        min-width: 0;
+        flex: 1;
+        padding: 14px 8px;
+    }
+
+    .writing-result-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+
+.writing-exit-button {
+    padding: 10px 17px;
+    background: rgb(200, 216, 248);
+    border: 1px solid rgb(190, 205, 225);
+    border-radius: 9px;
+    color: rgb(65, 95, 140);
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.writing-exit-button:hover {
+    background: rgb(235, 242, 252);
+}
+
+html[data-theme="dark"] .writing-exit-button {
+    background: rgb(38, 51, 72);
+    border-color: rgb(75, 95, 125);
+    color: rgb(210, 225, 250);
+}
+
+.exam-instructions-modal {
+    position: relative;
+}
+
+.exam-instructions-close {
+    position: absolute;
+    top: 16px;
+    left: 16px;
+    width: 34px;
+    height: 34px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid rgba(100, 120, 150, 0.2);
+    border-radius: 50%;
+    background: rgba(100, 120, 150, 0.08);
+    color: rgb(90, 105, 125);
+    font-size: 24px;
+    line-height: 1;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.exam-instructions-close:hover {
+    background: rgb(65, 115, 190);
+    border-color: rgb(65, 115, 190);
+    color: rgb(255, 255, 255);
+    transform: rotate(90deg);
+}

@@ -1,0 +1,501 @@
+
+.sentence-page {
+  width: 100%;
+  max-width: 950px;
+  margin: 0 auto;
+  padding: 35px 24px 60px;
+  text-align: center;
+}
+
+/* Back button */
+.sentence-back {
+  display: block;
+  padding: 10px 16px;
+  background: rgb(239, 246, 255);
+  color: rgb(47, 111, 204);
+  border: 1px solid rgb(220, 230, 245);
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+/* Heading */
+.sentence-label {
+  margin-top: 38px;
+  color: rgb(47, 111, 204);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.sentence-page > h1 {
+  color: rgb(38, 54, 82);
+  font-size: 38px;
+  margin: 12px 0;
+}
+
+.sentence-intro {
+  color: rgb(91, 108, 132);
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+/* Categories */
+.sentence-categories {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 20px auto;
+}
+
+.sentence-categories button {
+  padding: 10px 17px;
+  background: rgb(239, 246, 255);
+  color: rgb(38, 54, 82);
+  border: 1px solid rgb(220, 230, 245);
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.2s ease;
+}
+
+.sentence-categories button:hover {
+  background: rgb(216, 232, 255);
+}
+
+.sentence-categories button.active {
+  background: rgb(47, 111, 204);
+  color: rgb(255, 255, 255);
+  border-color: rgb(47, 111, 204);
+}
+
+/* Translation */
+.sentence-meaning {
+  padding: 22px 18px;
+  background: rgb(239, 246, 255);
+  border: 1px solid rgb(220, 230, 245);
+  border-radius: 16px;
+}
+
+.sentence-meaning span {
+  color: rgb(47, 111, 204);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.sentence-meaning h3 {
+  color: rgb(38, 54, 82);
+  font-size: 21px;
+  margin: 12px 0 0;
+}
+
+/* Sentence list */
+.sentence-list {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  margin-top: 22px;
+}
+
+.sentence-category-section {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.sentence-category-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0;
+  font-size: 18px;
+  color: rgb(38, 54, 82);
+}
+
+.sentence-category-heading span {
+  font-size: 12px;
+  font-weight: 500;
+  color: rgb(47, 111, 204);
+  background: rgb(216, 232, 255);
+  padding: 5px 10px;
+  border-radius: 20px;
+}
+
+.sentence-category-rows {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.sentence-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 13px 17px;
+  background: rgb(239, 246, 255);
+  border: 1px solid rgb(220, 230, 245);
+  border-radius: 12px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.sentence-row:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 16px rgba(38, 54, 82, 0.08);
+}
+
+.sentence-row-number {
+  min-width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  background: rgb(216, 232, 255);
+  color: rgb(47, 111, 204);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.sentence-row-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.sentence-row-content h3 {
+  margin: 0 0 4px;
+  font-size: 21px;
+  color: rgb(38, 54, 82);
+}
+
+.sentence-pronunciation {
+  margin: 0 0 4px;
+  color: rgb(91, 108, 132);
+  font-size: 15px;
+}
+
+.sentence-row-content .sentence-meaning {
+  font-size: 16px;
+  display: block;
+  width: 100%;
+  height: auto;
+  min-height: 0;
+  padding: 0;
+  margin: 4px 0 0;
+  border: none;
+  border-radius: 0;
+  background: transparent;
+  text-align: center;
+  line-height: 1.5;
+  color: rgb(91, 108, 132);
+}
+
+/* Responsive layout */
+@media (max-width: 600px) {
+  .sentence-row {
+    padding: 12px 14px;
+    gap: 10px;
+  }
+
+  .sentence-row-content h3 {
+    font-size: 16px;
+  }
+
+  .sentence-pronunciation,
+  .sentence-row-content .sentence-meaning {
+    font-size: 12px;
+  }
+
+  .sentence-category-heading {
+    font-size: 19px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .sentence-page {
+    padding: 22px 15px 40px;
+  }
+
+  .sentence-page > h1 {
+    font-size: 30px;
+  }
+
+  .sentence-card {
+    padding: 28px 18px;
+    border-radius: 19px;
+  }
+
+  .sentence-card > h2 {
+    font-size: 24px;
+  }
+
+  .sentence-meaning h3 {
+    font-size: 19px;
+  }
+}
+
+/* Sentence practice call-to-action */
+.sentence-practice-cta {
+  max-width: 650px;
+  margin: 25px auto;
+  padding: 25px;
+  background: rgb(239, 246, 255);
+  border: 1px solid rgb(220, 230, 245);
+  border-radius: 18px;
+}
+
+.sentence-practice-cta h3 {
+  color: rgb(38, 54, 82);
+  margin-bottom: 10px;
+}
+
+.sentence-practice-cta p {
+  color: rgb(91, 108, 132);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.sentence-practice-cta button {
+  margin-top: 12px;
+  padding: 12px 20px;
+  background: rgb(47, 111, 204);
+  color: rgb(255, 255, 255);
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+/* Language selector */
+.sentence-language-select {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin: 25px auto;
+  flex-wrap: wrap;
+}
+
+.sentence-language-select label {
+  color: rgb(38, 54, 82);
+  font-size: 15px;
+  font-weight: 600;
+}
+
+/* Custom language dropdown */
+.sentence-custom-dropdown {
+  position: relative;
+  width: 180px;
+}
+
+.sentence-dropdown-button {
+  width: 100%;
+  height: 44px;
+  padding: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border: 1px solid rgb(210, 225, 245);
+  border-radius: 10px;
+  background: rgb(255, 255, 255);
+  color: rgb(38, 54, 82);
+  font-size: 14px;
+  cursor: pointer;
+  text-align: left;
+}
+
+.sentence-dropdown-menu {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  width: 100%;
+  max-height: 220px;
+  overflow-y: auto;
+  background: rgb(255, 255, 255);
+  border: 1px solid rgb(210, 225, 245);
+  border-radius: 12px;
+  padding: 5px;
+  box-shadow: 0 6px 18px rgba(45, 85, 145, 0.12);
+  z-index: 20;
+}
+
+.sentence-dropdown-option {
+  display: block;
+  width: 100%;
+  padding: 11px 12px;
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  color: rgb(38, 54, 82);
+  font-size: 14px;
+  text-align: left;
+  cursor: pointer;
+}
+
+.sentence-dropdown-option:hover {
+  background: rgb(242, 247, 255);
+}
+
+.sentence-dropdown-option.selected {
+  background: rgb(230, 240, 255);
+  color: rgb(65, 115, 190);
+  font-weight: 600;
+}
+
+/* Sentence meaning */
+.sentence-row-content .sentence-meaning {
+  font-size: 16px;
+  display: block;
+  width: 100%;
+  height: auto;
+  min-height: 0;
+  padding: 0;
+  margin: 4px 0 0;
+  border: none;
+  border-radius: 0;
+  background: transparent;
+  text-align: center;
+  line-height: 1.5;
+}
+
+
+/* =================================
+   DARK MODE - SENTENCE PAGE
+================================= */
+
+html[data-theme="dark"] .sentence-page {
+    color: rgb(240, 244, 252);
+}
+
+html[data-theme="dark"] .sentence-back {
+    background: rgb(34, 46, 67);
+    color: rgb(130, 175, 255);
+    border-color: rgb(58, 75, 103);
+}
+
+html[data-theme="dark"] .sentence-label {
+    color: rgb(130, 175, 255);
+}
+
+html[data-theme="dark"] .sentence-page > h1 {
+    color: rgb(240, 244, 252);
+}
+
+html[data-theme="dark"] .sentence-intro {
+    color: rgb(190, 203, 224);
+}
+
+/* Category buttons */
+
+html[data-theme="dark"] .sentence-categories button {
+    background: rgb(34, 46, 67);
+    color: rgb(225, 234, 248);
+    border-color: rgb(58, 75, 103);
+}
+
+html[data-theme="dark"] .sentence-categories button:hover {
+    background: rgb(43, 67, 105);
+}
+
+html[data-theme="dark"] .sentence-categories button.active {
+    background: rgb(55, 115, 210);
+    color: rgb(255, 255, 255);
+    border-color: rgb(55, 115, 210);
+}
+
+/* Translation */
+
+html[data-theme="dark"] .sentence-meaning {
+    background: rgb(34, 46, 67);
+    border-color: rgb(58, 75, 103);
+}
+
+html[data-theme="dark"] .sentence-meaning span {
+    color: rgb(130, 175, 255);
+}
+
+html[data-theme="dark"] .sentence-meaning h3 {
+    color: rgb(240, 244, 252);
+}
+
+/* Sentence categories */
+
+html[data-theme="dark"] .sentence-category-heading {
+    color: rgb(240, 244, 252);
+}
+
+html[data-theme="dark"] .sentence-category-heading span {
+    background: rgb(43, 67, 105);
+    color: rgb(160, 195, 255);
+}
+
+/* Sentence rows */
+
+html[data-theme="dark"] .sentence-row {
+    background: rgb(29, 41, 61);
+    border-color: rgb(58, 75, 103);
+}
+
+html[data-theme="dark"] .sentence-row:hover {
+    box-shadow: 0 5px 16px rgba(0, 0, 0, 0.2);
+}
+
+html[data-theme="dark"] .sentence-row-number {
+    background: rgb(43, 67, 105);
+    color: rgb(160, 195, 255);
+}
+
+html[data-theme="dark"] .sentence-row-content h3 {
+    color: rgb(240, 244, 252);
+}
+
+html[data-theme="dark"] .sentence-pronunciation {
+    color: rgb(190, 203, 224);
+}
+
+html[data-theme="dark"] .sentence-row-content .sentence-meaning {
+    background: transparent;
+    color: rgb(190, 203, 224);
+}
+
+/* Practice call-to-action */
+
+html[data-theme="dark"] .sentence-practice-cta {
+    background: rgb(29, 41, 61);
+    border-color: rgb(58, 75, 103);
+}
+
+html[data-theme="dark"] .sentence-practice-cta h3 {
+    color: rgb(240, 244, 252);
+}
+
+html[data-theme="dark"] .sentence-practice-cta p {
+    color: rgb(190, 203, 224);
+}
+
+/* Language selector */
+
+html[data-theme="dark"] .sentence-language-select label {
+    color: rgb(225, 234, 248);
+}
+
+html[data-theme="dark"] .sentence-dropdown-button,
+html[data-theme="dark"] .sentence-dropdown-menu {
+    background: rgb(34, 46, 67);
+    color: rgb(240, 244, 252);
+    border-color: rgb(58, 75, 103);
+}
+
+html[data-theme="dark"] .sentence-dropdown-option {
+    color: rgb(225, 234, 248);
+}
+
+html[data-theme="dark"] .sentence-dropdown-option:hover,
+html[data-theme="dark"] .sentence-dropdown-option.selected {
+    background: rgb(43, 67, 105);
+    color: rgb(160, 195, 255);
+}
+

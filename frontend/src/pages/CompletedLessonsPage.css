@@ -1,0 +1,185 @@
+
+.completed-lessons-page {
+  width: 90%;
+  max-width: 900px;
+  margin: 45px auto;
+  color: rgb(38, 54, 82);
+}
+
+.completed-lessons-back {
+  padding: 10px 16px;
+  margin-bottom: 28px;
+  background: rgb(239, 246, 255);
+  color: rgb(47, 111, 204);
+  border: 1px solid rgb(210, 225, 245);
+  border-radius: 9px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.completed-lessons-back:hover {
+  background: rgb(220, 235, 255);
+}
+
+.completed-lessons-header {
+  margin-bottom: 28px;
+}
+
+.completed-lessons-header > p {
+  color: rgb(47, 111, 204);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.completed-lessons-header h1 {
+  margin: 10px 0;
+  font-size: 32px;
+  color: rgb(61, 114, 198);
+}
+
+.completed-lessons-header span {
+  color: rgb(91, 108, 132);
+  font-size: 14px;
+}
+
+.completed-lessons-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.completed-lesson-item {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 20px 22px;
+  background: rgb(255, 255, 255);
+  border: 1px solid rgb(220, 230, 245);
+  border-radius: 14px;
+  box-shadow: 0 4px 14px rgba(38, 54, 82, 0.04);
+}
+
+.completed-lesson-number {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  flex-shrink: 0;
+  background: rgb(239, 246, 255);
+  color: rgb(47, 111, 204);
+  border-radius: 12px;
+  font-weight: 700;
+}
+
+.completed-lesson-info {
+  flex: 1;
+}
+
+.completed-lesson-info h3 {
+  margin: 0 0 6px;
+  color: rgb(38, 54, 82);
+  font-size: 16px;
+}
+
+.completed-lesson-info p {
+  margin: 0;
+  color: rgb(91, 108, 132);
+  font-size: 13px;
+}
+
+.completed-lesson-check {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  background: rgb(226, 242, 233);
+  color: rgb(43, 132, 83);
+  border-radius: 50%;
+  font-weight: 700;
+}
+
+.completed-lessons-empty {
+  padding: 55px 25px;
+  text-align: center;
+  background: rgb(255, 255, 255);
+  border: 1px solid rgb(220, 230, 245);
+  border-radius: 16px;
+}
+
+.completed-lessons-empty > div {
+  margin-bottom: 14px;
+  font-size: 38px;
+}
+
+.completed-lessons-empty h2 {
+  margin-bottom: 10px;
+  font-size: 20px;
+}
+
+.completed-lessons-empty p {
+  max-width: 400px;
+  margin: 0 auto;
+  color: rgb(91, 108, 132);
+  line-height: 1.7;
+}
+
+/* Dark mode */
+
+html[data-theme="dark"] .completed-lessons-page {
+  color: rgb(235, 241, 252);
+}
+
+html[data-theme="dark"] .completed-lessons-back {
+  background: rgb(34, 46, 67);
+  color: rgb(130, 175, 255);
+  border-color: rgb(58, 75, 103);
+}
+
+html[data-theme="dark"] .completed-lessons-back:hover {
+  background: rgb(45, 62, 89);
+}
+
+html[data-theme="dark"] .completed-lessons-header > p {
+  color: rgb(130, 175, 255);
+}
+
+html[data-theme="dark"] .completed-lessons-header span {
+  color: rgb(190, 203, 224);
+}
+
+html[data-theme="dark"] .completed-lesson-item,
+html[data-theme="dark"] .completed-lessons-empty {
+  background: rgb(29, 41, 61);
+  border-color: rgb(58, 75, 103);
+}
+
+html[data-theme="dark"] .completed-lesson-number {
+  background: rgb(45, 62, 89);
+  color: rgb(130, 175, 255);
+}
+
+html[data-theme="dark"] .completed-lesson-info h3,
+html[data-theme="dark"] .completed-lessons-empty h2 {
+  color: rgb(240, 244, 252);
+}
+
+html[data-theme="dark"] .completed-lesson-info p,
+html[data-theme="dark"] .completed-lessons-empty p {
+  color: rgb(190, 203, 224);
+}
+
+@media (max-width: 600px) {
+  .completed-lessons-header h1 {
+    font-size: 27px;
+  }
+
+  .completed-lesson-item {
+    padding: 16px;
+    gap: 12px;
+  }
+}

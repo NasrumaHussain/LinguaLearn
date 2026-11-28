@@ -1,0 +1,391 @@
+
+.profile-page {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 30px 20px 70px;
+    text-align: left;
+    color: rgb(38, 54, 82);
+}
+
+.profile-back-button {
+    background: transparent;
+    border: none;
+    color: rgb(47, 111, 204);
+    font-size: 14px;
+    cursor: pointer;
+    margin-bottom: 30px;
+}
+
+.profile-header {
+    margin-bottom: 35px;
+}
+
+.profile-header > p {
+    color: rgb(47, 111, 204);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.profile-header h1 {
+    margin: 10px 0;
+    font-size: 34px;
+    color: rgb(30, 48, 75);
+}
+
+.profile-header span {
+    color: rgb(75, 94, 120);
+    font-size: 14px;
+}
+
+.profile-section {
+    background: rgb(255, 255, 255);
+    border: 1px solid rgb(210, 222, 240);
+    border-radius: 18px;
+    padding: 27px;
+    margin-bottom: 22px;
+    box-shadow: 0 5px 18px rgba(35, 75, 130, 0.06);
+}
+
+.profile-section-heading {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    margin-bottom: 24px;
+}
+
+.profile-section-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 46px;
+    height: 46px;
+    flex-shrink: 0;
+    background: rgb(239, 246, 255);
+    border-radius: 13px;
+    font-size: 22px;
+}
+
+.profile-section-heading h2 {
+    margin: 0 0 5px;
+    color: rgb(30, 48, 75);
+    font-size: 18px;
+}
+
+.profile-section-heading p {
+    margin: 0;
+    color: rgb(75, 94, 120);
+    font-size: 13px;
+}
+
+.profile-user-card {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+    padding: 20px;
+    margin-bottom: 25px;
+    background: linear-gradient(
+        110deg,
+        rgb(239, 246, 255),
+        rgb(224, 242, 254)
+    );
+    border: 1px solid rgb(210, 228, 248);
+    border-radius: 15px;
+}
+
+.profile-avatar {
+    width: 62px;
+    height: 62px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: linear-gradient(
+        135deg,
+        rgb(76, 145, 220),
+        rgb(91, 184, 220)
+    );
+    color: rgb(255, 255, 255);
+    font-size: 21px;
+    font-weight: 700;
+}
+
+.profile-user-card h3 {
+    margin: 0 0 5px;
+    color: rgb(35, 51, 79);
+    font-size: 17px;
+}
+
+.profile-user-card p {
+    margin: 0 0 5px;
+    color: rgb(75, 94, 120);
+    font-size: 13px;
+}
+
+.profile-user-card span {
+    color: rgb(47, 111, 204);
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.profile-form {
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+}
+
+.profile-form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.profile-form-group label {
+    color: rgb(48, 65, 94);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.profile-form-group input {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid rgb(211, 222, 239);
+    border-radius: 10px;
+    outline: none;
+    background: rgb(249, 251, 255);
+    color: rgb(38, 54, 82);
+    font-size: 14px;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.profile-form-group input:focus {
+    border-color: rgb(91, 145, 220);
+    box-shadow: 0 0 0 3px rgba(91, 145, 220, 0.12);
+}
+
+.profile-save-button {
+    align-self: flex-start;
+    padding: 11px 21px;
+    border: none;
+    border-radius: 9px;
+    background: linear-gradient(
+        110deg,
+        rgb(47, 111, 204),
+        rgb(75, 157, 220)
+    );
+    color: rgb(255, 255, 255);
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.profile-save-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 12px rgba(47, 111, 204, 0.22);
+}
+
+.profile-save-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.profile-status {
+    margin: 0;
+    color: rgb(43, 139, 91);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.profile-stats {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 15px;
+}
+
+.profile-stat-card {
+    padding: 20px;
+    background: rgb(248, 250, 255);
+    border: 1px solid rgb(218, 227, 242);
+    border-radius: 14px;
+}
+
+.profile-stat-card > span {
+    font-size: 25px;
+}
+
+.profile-stat-card p {
+    margin: 12px 0 8px;
+    color: rgb(75, 94, 120);
+    font-size: 12px;
+}
+
+.profile-stat-card h3 {
+    margin: 0;
+    color: rgb(35, 85, 155);
+    font-size: 22px;
+    overflow-wrap: anywhere;
+}
+
+.profile-progress-info {
+    margin-top: 25px;
+}
+
+.profile-progress-info > div:first-child {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 10px;
+    color: rgb(48, 65, 94);
+    font-size: 13px;
+}
+
+.profile-progress-info span {
+    color: rgb(75, 94, 120);
+}
+
+.profile-progress-track {
+    width: 100%;
+    height: 10px;
+    overflow: hidden;
+    background: rgb(228, 237, 249);
+    border-radius: 20px;
+}
+
+.profile-progress-fill {
+    height: 100%;
+    background: linear-gradient(
+        90deg,
+        rgb(47, 111, 204),
+        rgb(91, 184, 220)
+    );
+    border-radius: 20px;
+    transition: width 0.3s ease;
+}
+
+/* DARK MODE */
+
+html[data-theme="dark"] .profile-page {
+    color: rgb(235, 241, 252);
+}
+
+html[data-theme="dark"] .profile-header h1,
+html[data-theme="dark"] .profile-section-heading h2 {
+    color: rgb(240, 244, 252);
+}
+
+html[data-theme="dark"] .profile-header span,
+html[data-theme="dark"] .profile-section-heading p {
+    color: rgb(183, 197, 218);
+}
+
+html[data-theme="dark"] .profile-header > p {
+    color: rgb(130, 190, 245);
+}
+
+html[data-theme="dark"] .profile-section {
+    background: rgb(29, 41, 61);
+    border-color: rgb(58, 75, 103);
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.12);
+}
+
+html[data-theme="dark"] .profile-section-icon {
+    background: rgb(43, 59, 85);
+}
+
+html[data-theme="dark"] .profile-user-card {
+    background: linear-gradient(
+        110deg,
+        rgb(39, 54, 82),
+        rgb(38, 72, 99)
+    );
+    border-color: rgb(65, 100, 135);
+}
+
+html[data-theme="dark"] .profile-user-card h3 {
+    color: rgb(240, 244, 252);
+}
+
+html[data-theme="dark"] .profile-user-card p {
+    color: rgb(195, 207, 227);
+}
+
+html[data-theme="dark"] .profile-user-card span {
+    color: rgb(135, 195, 245);
+}
+
+html[data-theme="dark"] .profile-form-group label {
+    color: rgb(220, 229, 244);
+}
+
+html[data-theme="dark"] .profile-form-group input {
+    background: rgb(34, 46, 67);
+    border-color: rgb(66, 83, 112);
+    color: rgb(240, 244, 252);
+}
+
+html[data-theme="dark"] .profile-form-group input:focus {
+    border-color: rgb(116, 157, 238);
+    box-shadow: 0 0 0 3px rgba(116, 157, 238, 0.14);
+}
+
+html[data-theme="dark"] .profile-status {
+    color: rgb(139, 222, 172);
+}
+
+html[data-theme="dark"] .profile-stat-card {
+    background: rgb(34, 46, 67);
+    border-color: rgb(58, 75, 103);
+}
+
+html[data-theme="dark"] .profile-stat-card p {
+    color: rgb(183, 197, 218);
+}
+
+html[data-theme="dark"] .profile-stat-card h3 {
+    color: rgb(145, 190, 250);
+}
+
+html[data-theme="dark"] .profile-progress-info > div:first-child {
+    color: rgb(220, 229, 244);
+}
+
+html[data-theme="dark"] .profile-progress-info span {
+    color: rgb(183, 197, 218);
+}
+
+html[data-theme="dark"] .profile-progress-track {
+    background: rgb(52, 67, 91);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 650px) {
+    .profile-page {
+        padding: 25px 15px 50px;
+    }
+
+    .profile-section {
+        padding: 20px;
+    }
+
+    .profile-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .profile-header h1 {
+        font-size: 29px;
+    }
+
+    .profile-user-card {
+        padding: 15px;
+    }
+
+    .profile-progress-info > div:first-child {
+        flex-direction: column;
+        gap: 5px;
+    }
+}

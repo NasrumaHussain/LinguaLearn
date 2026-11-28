@@ -1,0 +1,468 @@
+
+.vocabulary-page {
+  width: 100%;
+  max-width: 950px;
+  margin: 0 auto;
+  padding: 35px 24px 60px;
+  text-align: center;
+}
+
+/* Back button */
+.vocabulary-back {
+  display: block;
+  padding: 10px 16px;
+  background: rgb(239, 246, 255);
+  color: rgb(38, 54, 82);
+  border: 1px solid rgb(220, 230, 245);
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.2s ease;
+}
+
+.vocabulary-back:hover {
+  background: rgb(216, 232, 255);
+}
+
+/* Page heading */
+.vocabulary-label {
+  margin-top: 38px;
+  color: rgb(47, 111, 204);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.vocabulary-page > h1 {
+  color: rgb(38, 54, 82);
+  font-size: 38px;
+  margin: 12px 0;
+}
+
+.vocabulary-intro {
+  color: rgb(91, 108, 132);
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+/* Vocabulary card */
+.vocabulary-card {
+  width: 100%;
+  max-width: 570px;
+  margin: 35px auto;
+  padding: 38px 32px;
+  background: rgb(239, 246, 255);
+  border: 1px solid rgb(220, 230, 245);
+  border-radius: 24px;
+  box-shadow: 0 10px 30px rgba(38, 54, 82, 0.08);
+}
+
+.word-counter {
+  color: rgb(91, 108, 132);
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 22px;
+}
+
+.vocabulary-card > h2 {
+  color: rgb(38, 54, 82);
+  font-size: 44px;
+  font-weight: 700;
+  margin: 0 0 8px;
+  line-height: 1.4;
+}
+
+.pronunciation {
+  color: rgb(47, 111, 204);
+  font-size: 19px;
+  margin: 8px 0 20px;
+}
+
+/* Save word */
+.save-word-button {
+  display: block;
+  margin: 18px auto 28px;
+  padding: 11px 23px;
+  border: 1px solid rgb(47, 111, 204);
+  border-radius: 25px;
+  background: rgb(255, 255, 255);
+  color: rgb(47, 111, 204);
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.2s ease;
+}
+
+.save-word-button:hover {
+  background: rgb(216, 232, 255);
+  transform: translateY(-2px);
+}
+
+/* Meaning section */
+.meaning-box {
+  margin: 25px 0;
+  padding: 23px 18px;
+  background: rgb(255, 255, 255);
+  border: 1px solid rgb(220, 230, 245);
+  border-radius: 16px;
+}
+
+.meaning-box span {
+  color: rgb(47, 111, 204);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.meaning-box h3 {
+  color: rgb(38, 54, 82);
+  font-size: 23px;
+  margin: 15px 0 0;
+}
+
+/* Previous and next */
+.word-navigation {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 28px;
+}
+
+.word-navigation button {
+  min-width: 115px;
+  padding: 12px 18px;
+  background: rgb(47, 111, 204);
+  color: rgb(255, 255, 255);
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.2s ease;
+}
+
+.word-navigation button:hover:not(:disabled) {
+  background: rgb(28, 78, 155);
+  transform: translateY(-2px);
+}
+
+.word-navigation button:disabled {
+  background: rgb(190, 207, 230);
+  color: rgb(91, 108, 132);
+  opacity: 0.75;
+  cursor: not-allowed;
+}
+
+/* Quiz and completion buttons */
+.start-quiz-button,
+.lesson-complete-button {
+  display: block;
+  width: 100%;
+  max-width: 290px;
+  margin: 18px auto 0;
+  padding: 13px 18px;
+  border: none;
+  border-radius: 10px;
+  color: rgb(255, 255, 255);
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.2s ease;
+}
+
+.start-quiz-button {
+  background: rgb(28, 78, 155);
+}
+
+.start-quiz-button:hover {
+  background: rgb(47, 111, 204);
+}
+
+.lesson-complete-button {
+  background: rgb(47, 111, 204);
+}
+
+.lesson-complete-button:hover {
+  background: rgb(28, 78, 155);
+}
+
+.vocabulary-back:focus-visible,
+.save-word-button:focus-visible,
+.word-navigation button:focus-visible,
+.start-quiz-button:focus-visible,
+.lesson-complete-button:focus-visible {
+  outline: 3px solid rgb(47, 111, 204);
+  outline-offset: 3px;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .vocabulary-page {
+    padding: 22px 15px 40px;
+  }
+
+  .vocabulary-page > h1 {
+    font-size: 31px;
+  }
+
+  .vocabulary-intro {
+    font-size: 14px;
+  }
+
+  .vocabulary-card {
+    padding: 28px 18px;
+    border-radius: 19px;
+  }
+
+  .vocabulary-card > h2 {
+    font-size: 34px;
+  }
+
+  .pronunciation {
+    font-size: 17px;
+  }
+
+  .meaning-box h3 {
+    font-size: 21px;
+  }
+}
+
+/* Word selector */
+.vocabulary-selector {
+  max-width: 750px;
+  margin: 30px auto;
+  padding: 22px;
+  background: rgb(239, 246, 255);
+  border: 1px solid rgb(220, 230, 245);
+  border-radius: 18px;
+}
+
+.selector-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.selector-heading h3 {
+  margin: 0;
+  color: rgb(38, 54, 82);
+  font-size: 17px;
+}
+
+.selector-heading span {
+  color: rgb(91, 108, 132);
+  font-size: 13px;
+}
+
+.word-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.word-select-button {
+  padding: 10px 16px;
+  background: rgb(255, 255, 255);
+  color: rgb(38, 54, 82);
+  border: 1px solid rgb(220, 230, 245);
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: 0.2s ease;
+}
+
+.word-select-button:hover {
+  background: rgb(216, 232, 255);
+}
+
+.word-select-button.active {
+  background: rgb(47, 111, 204);
+  color: rgb(255, 255, 255);
+  border-color: rgb(47, 111, 204);
+}
+
+/* Example sentence */
+.example-sentence-box {
+  margin: 25px 0;
+  padding: 22px 18px;
+  background: rgb(239, 246, 255);
+  border: 1px solid rgb(220, 230, 245);
+  border-radius: 16px;
+}
+
+.example-label {
+  margin: 0 0 14px;
+  color: rgb(47, 111, 204);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.example-sentence-box h3 {
+  margin: 0;
+  color: rgb(38, 54, 82);
+  font-size: 21px;
+  line-height: 1.6;
+}
+
+.example-pronunciation {
+  margin: 12px 0;
+  color: rgb(47, 111, 204);
+  font-size: 14px;
+}
+
+.example-translation {
+  color: rgb(91, 108, 132);
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+
+/* =================================
+   DARK MODE - VOCABULARY PAGE
+================================= */
+
+html[data-theme="dark"] .vocabulary-page > h1 {
+    color: rgb(240, 244, 252);
+}
+
+html[data-theme="dark"] .vocabulary-intro {
+    color: rgb(190, 203, 224);
+}
+
+html[data-theme="dark"] .vocabulary-label,
+html[data-theme="dark"] .pronunciation,
+html[data-theme="dark"] .meaning-box span,
+html[data-theme="dark"] .example-label {
+    color: rgb(130, 175, 255);
+}
+
+/* Back button */
+
+html[data-theme="dark"] .vocabulary-back {
+    background: rgb(34, 46, 67);
+    color: rgb(225, 234, 248);
+    border-color: rgb(58, 75, 103);
+}
+
+html[data-theme="dark"] .vocabulary-back:hover {
+    background: rgb(48, 65, 94);
+}
+
+/* Main vocabulary card */
+
+html[data-theme="dark"] .vocabulary-card {
+    background: rgb(29, 41, 61);
+    border-color: rgb(58, 75, 103);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+html[data-theme="dark"] .word-counter {
+    color: rgb(190, 203, 224);
+}
+
+html[data-theme="dark"] .vocabulary-card > h2 {
+    color: rgb(245, 247, 252);
+}
+
+/* Meaning box */
+
+html[data-theme="dark"] .meaning-box {
+    background: rgb(34, 46, 67);
+    border-color: rgb(58, 75, 103);
+}
+
+html[data-theme="dark"] .meaning-box h3 {
+    color: rgb(235, 241, 252);
+}
+
+/* Save word button */
+
+html[data-theme="dark"] .save-word-button {
+    background: rgb(34, 46, 67);
+    color: rgb(145, 185, 255);
+    border-color: rgb(85, 135, 210);
+}
+
+html[data-theme="dark"] .save-word-button:hover {
+    background: rgb(48, 65, 94);
+}
+
+/* Word navigation */
+
+html[data-theme="dark"] .word-navigation button:disabled {
+    background: rgb(58, 75, 103);
+    color: rgb(170, 186, 210);
+}
+
+/* Word selector */
+
+html[data-theme="dark"] .vocabulary-selector {
+    background: rgb(34, 46, 67);
+    border-color: rgb(58, 75, 103);
+}
+
+html[data-theme="dark"] .selector-heading h3 {
+    color: rgb(240, 244, 252);
+}
+
+html[data-theme="dark"] .selector-heading span {
+    color: rgb(190, 203, 224);
+}
+
+html[data-theme="dark"] .word-select-button {
+    background: rgb(29, 41, 61);
+    color: rgb(225, 234, 248);
+    border-color: rgb(58, 75, 103);
+}
+
+html[data-theme="dark"] .word-select-button:hover {
+    background: rgb(48, 65, 94);
+}
+
+html[data-theme="dark"] .word-select-button.active {
+    background: rgb(55, 115, 210);
+    color: rgb(255, 255, 255);
+    border-color: rgb(55, 115, 210);
+}
+
+/* Example sentence */
+
+html[data-theme="dark"] .example-sentence-box {
+    background: rgb(34, 46, 67);
+    border-color: rgb(58, 75, 103);
+}
+
+html[data-theme="dark"] .example-sentence-box h3 {
+    color: rgb(240, 244, 252);
+}
+
+html[data-theme="dark"] .example-pronunciation {
+    color: rgb(145, 185, 255);
+}
+
+html[data-theme="dark"] .example-translation {
+    color: rgb(190, 203, 224);
+}
+
+/* lastly added
+Subtle background for Vocabulary page */
+
+.vocabulary-page {
+  background:
+    radial-gradient(
+      circle at 8% 12%,
+      rgba(76, 158, 250, 0.09),
+      transparent 28%
+    ),
+    radial-gradient(
+      circle at 92% 75%,
+      rgba(35, 105, 226, 0.07),
+      transparent 30%
+    );
+  border-radius: 24px;
+}

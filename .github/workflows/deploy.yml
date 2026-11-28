@@ -22,15 +22,17 @@ jobs:
           node-version: 22
 
       - name: Install dependencies
-        run: npm install
+        working-directory: frontend
+        run: npm ci
 
       - name: Build React app
+        working-directory: frontend
         run: npm run build
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: dist
+          path: frontend/dist
 
   deploy:
     needs: build

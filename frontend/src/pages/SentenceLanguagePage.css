@@ -1,0 +1,172 @@
+
+.sentence-language-page {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 35px 24px 60px;
+  text-align: center;
+}
+
+.sentence-language-page .sentence-back {
+  display: block;
+  padding: 10px 16px;
+  background: rgb(239, 246, 255);
+  color: rgb(47, 111, 204);
+  border: 1px solid rgb(220, 230, 245);
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.sentence-language-page .sentence-label {
+  margin-top: 38px;
+  color: rgb(47, 111, 204);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.sentence-language-page h1 {
+  max-width: 750px;
+  margin: 20px auto 16px;
+  font-size: clamp(32px, 5vw, 44px);
+  line-height: 1.2;
+  text-align: center;
+  text-wrap: balance;
+  color: rgb(38, 54, 82);
+}
+
+.sentence-language-page .sentence-intro {
+  max-width: 600px;
+  margin: 0 auto;
+  color: rgb(91, 108, 132);
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.sentence-language-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  margin-top: 40px;
+}
+
+.sentence-language-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-height: 210px;
+  padding: 25px;
+  text-align: left;
+  background: rgb(239, 246, 255);
+  border: 1px solid rgb(220, 230, 245);
+  border-radius: 18px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.sentence-language-card:hover {
+  transform: translateY(-4px);
+  border-color: rgb(47, 111, 204);
+  box-shadow: 0 10px 25px rgba(38, 54, 82, 0.1);
+}
+
+.sentence-native {
+  color: rgb(47, 111, 204);
+  font-size: 30px;
+  margin-bottom: 12px;
+}
+
+.sentence-language-card h2 {
+  color: rgb(38, 54, 82);
+  font-size: 19px;
+  margin: 0 0 8px;
+}
+
+.sentence-language-card p {
+  color: rgb(91, 108, 132);
+  font-size: 13px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.sentence-card-link {
+  margin-top: auto;
+  padding-top: 18px;
+  color: rgb(47, 111, 204);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+@media (max-width: 750px) {
+  .sentence-language-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 500px) {
+  .sentence-language-page {
+    padding: 22px 15px 40px;
+  }
+
+  .sentence-language-page > h1 {
+    font-size: 27px;
+  }
+
+  .sentence-language-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* =================================
+   DARK MODE - SENTENCE LANGUAGE PAGE
+================================= */
+
+html[data-theme="dark"] .sentence-language-page {
+    color: rgb(240, 244, 252);
+}
+
+html[data-theme="dark"] .sentence-language-page .sentence-back {
+    background: rgb(34, 46, 67);
+    color: rgb(130, 175, 255);
+    border-color: rgb(58, 75, 103);
+}
+
+html[data-theme="dark"] .sentence-language-page .sentence-label {
+    color: rgb(130, 175, 255);
+}
+
+html[data-theme="dark"] .sentence-language-page h1 {
+    color: rgb(240, 244, 252);
+}
+
+html[data-theme="dark"] .sentence-language-page .sentence-intro {
+    color: rgb(190, 203, 224);
+}
+
+html[data-theme="dark"] .sentence-language-card {
+    background: rgb(29, 41, 61);
+    border-color: rgb(58, 75, 103);
+}
+
+html[data-theme="dark"] .sentence-language-card:hover {
+    border-color: rgb(90, 155, 245);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+html[data-theme="dark"] .sentence-native {
+    color: rgb(130, 175, 255);
+}
+
+html[data-theme="dark"] .sentence-language-card h2 {
+    color: rgb(240, 244, 252);
+}
+
+html[data-theme="dark"] .sentence-language-card p {
+    color: rgb(190, 203, 224);
+}
+
+html[data-theme="dark"] .sentence-card-link {
+    color: rgb(130, 175, 255);
+}
+

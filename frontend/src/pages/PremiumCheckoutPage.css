@@ -1,0 +1,435 @@
+
+.premium-checkout {
+    width: 100%;
+    min-height: 100vh;
+    padding: 25px 5% 60px;
+    box-sizing: border-box;
+    background: rgb(244, 248, 255);
+    color: rgb(38, 54, 82);
+    transition: background 0.25s ease, color 0.25s ease;
+}
+
+.checkout-back {
+    border: none;
+    background: transparent;
+    color: rgb(65, 115, 190);
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    padding: 10px 0;
+    margin-bottom: 20px;
+}
+
+.checkout-back:hover {
+    color: rgb(40, 85, 155);
+}
+
+.checkout-container {
+    max-width: 1050px;
+    margin: 0 auto;
+}
+
+.checkout-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.premium-label {
+    display: inline-block;
+    color: rgb(65, 115, 190);
+    background: rgba(91, 145, 215, 0.12);
+    border-radius: 30px;
+    padding: 8px 17px;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.checkout-heading h1 {
+    font-size: 32px;
+    margin: 16px 0 9px;
+    color: rgb(38, 54, 82);
+}
+
+.checkout-heading p {
+    color: rgb(112, 127, 151);
+    margin: 0;
+    font-size: 15px;
+}
+
+.checkout-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 25px;
+    align-items: start;
+}
+
+.checkout-form-card,
+.checkout-summary {
+    background: rgb(255, 255, 255);
+    border: 1px solid rgb(224, 233, 247);
+    border-radius: 18px;
+    padding: 30px;
+    box-shadow: 0 8px 25px rgba(44, 78, 125, 0.07);
+}
+
+.checkout-form-card h2,
+.checkout-summary h2 {
+    margin: 0 0 22px;
+    font-size: 20px;
+    color: rgb(38, 54, 82);
+}
+
+.payment-methods {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.payment-option {
+    padding: 13px 10px;
+    border: 1px solid rgb(215, 226, 242);
+    border-radius: 10px;
+    background: rgb(249, 251, 255);
+    color: rgb(75, 91, 117);
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.payment-option:hover {
+    border-color: rgb(112, 155, 215);
+}
+
+.payment-option.active {
+    background: rgba(75, 128, 202, 0.10);
+    border: 1.5px solid rgb(65, 115, 190);
+    color: rgb(53, 101, 169);
+}
+
+.checkout-form-card form label {
+    display: block;
+    font-size: 13px;
+    font-weight: 650;
+    margin: 17px 0 8px;
+    color: rgb(61, 78, 105);
+}
+
+.checkout-form-card form input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 13px 14px;
+    border: 1px solid rgb(215, 225, 240);
+    border-radius: 9px;
+    outline: none;
+    background: rgb(250, 252, 255);
+    color: rgb(38, 54, 82);
+    font-size: 14px;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.checkout-form-card form input:focus {
+    border-color: rgb(82, 133, 202);
+    box-shadow: 0 0 0 3px rgba(82, 133, 202, 0.12);
+}
+
+.card-details-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.bank-demo-info {
+    padding: 20px;
+    margin: 15px 0;
+    background: rgba(83, 133, 198, 0.08);
+    border: 1px solid rgb(215, 228, 246);
+    border-radius: 12px;
+    line-height: 1.6;
+}
+
+.bank-demo-info h3 {
+    margin: 0 0 10px;
+    color: rgb(57, 105, 170);
+}
+
+.bank-demo-info p {
+    font-size: 13px;
+    color: rgb(100, 116, 140);
+}
+
+.pay-button {
+    width: 100%;
+    border: none;
+    border-radius: 10px;
+    padding: 15px;
+    margin-top: 25px;
+    background: linear-gradient(120deg, rgb(65, 115, 190), rgb(91, 145, 215));
+    color: rgb(255, 255, 255);
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 6px 15px rgba(65, 115, 190, 0.22);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.pay-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 9px 19px rgba(65, 115, 190, 0.28);
+}
+
+.checkout-error {
+    color: rgb(190, 55, 65);
+    font-size: 13px;
+    margin: 14px 0 0;
+}
+
+.demo-notice {
+    text-align: center;
+    font-size: 11px;
+    line-height: 1.6;
+    color: rgb(125, 139, 159);
+    margin: 17px 0 0;
+}
+
+.checkout-summary {
+    background: linear-gradient(145deg, rgb(235, 243, 255), rgb(249, 251, 255));
+    border-color: rgb(213, 227, 248);
+}
+
+.summary-premium-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 55px;
+    height: 55px;
+    border-radius: 16px;
+    margin: 10px 0 18px;
+    background: linear-gradient(135deg, rgb(65, 115, 190), rgb(116, 164, 225));
+    color: white;
+    font-size: 28px;
+    box-shadow: 0 6px 15px rgba(65, 115, 190, 0.2);
+}
+
+.checkout-summary h3 {
+    font-size: 19px;
+    margin: 0 0 7px;
+    color: rgb(38, 54, 82);
+}
+
+.checkout-summary > p {
+    color: rgb(112, 127, 151);
+    font-size: 13px;
+    margin: 0;
+}
+
+.checkout-summary ul {
+    list-style: none;
+    padding: 20px 0;
+    margin: 20px 0;
+    border-top: 1px solid rgb(218, 229, 245);
+    border-bottom: 1px solid rgb(218, 229, 245);
+}
+
+.checkout-summary li {
+    margin: 13px 0;
+    font-size: 13px;
+    color: rgb(74, 91, 119);
+}
+
+.checkout-summary li::before {
+    content: "✓";
+    color: rgb(65, 130, 195);
+    font-weight: 800;
+    margin-right: 10px;
+}
+
+.summary-total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    color: rgb(83, 99, 124);
+}
+
+.summary-total strong {
+    color: rgb(48, 91, 155);
+    font-size: 17px;
+}
+
+.checkout-success {
+    max-width: 520px;
+    margin: 100px auto;
+    padding: 45px 30px;
+    text-align: center;
+    background: rgb(255, 255, 255);
+    border: 1px solid rgb(224, 233, 247);
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(44, 78, 125, 0.09);
+}
+
+.success-icon {
+    width: 70px;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+    border-radius: 50%;
+    background: rgba(61, 165, 120, 0.13);
+    color: rgb(42, 151, 105);
+    font-size: 35px;
+    font-weight: 800;
+}
+
+.checkout-success h1 {
+    color: rgb(38, 54, 82);
+    font-size: 27px;
+}
+
+.checkout-success p {
+    color: rgb(112, 127, 151);
+    font-size: 14px;
+}
+
+.checkout-success .success-plan {
+    color: rgb(65, 115, 190);
+    font-weight: 700;
+    margin: 20px 0;
+}
+
+.checkout-success button {
+    border: none;
+    border-radius: 9px;
+    padding: 14px 25px;
+    margin-top: 12px;
+    background: rgb(65, 115, 190);
+    color: white;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.checkout-success button:hover {
+    background: rgb(48, 94, 162);
+}
+
+/* Dark mode */
+[data-theme="dark"] .premium-checkout {
+    background: rgb(24, 32, 47);
+    color: rgb(226, 234, 247);
+}
+
+[data-theme="dark"] .checkout-heading h1,
+[data-theme="dark"] .checkout-form-card h2,
+[data-theme="dark"] .checkout-summary h2,
+[data-theme="dark"] .checkout-summary h3,
+[data-theme="dark"] .checkout-success h1 {
+    color: rgb(229, 237, 250);
+}
+
+[data-theme="dark"] .checkout-heading p,
+[data-theme="dark"] .checkout-summary > p,
+[data-theme="dark"] .checkout-success p {
+    color: rgb(165, 179, 202);
+}
+
+[data-theme="dark"] .checkout-form-card,
+[data-theme="dark"] .checkout-success {
+    background: rgb(34, 45, 64);
+    border-color: rgb(57, 72, 96);
+}
+
+[data-theme="dark"] .checkout-summary {
+    background: linear-gradient(145deg, rgb(37, 54, 79), rgb(31, 43, 62));
+    border-color: rgb(57, 76, 105);
+}
+
+[data-theme="dark"] .checkout-form-card form label {
+    color: rgb(196, 208, 227);
+}
+
+[data-theme="dark"] .checkout-form-card form input {
+    background: rgb(27, 37, 54);
+    border-color: rgb(65, 81, 107);
+    color: rgb(235, 241, 250);
+}
+
+[data-theme="dark"] .payment-option {
+    background: rgb(29, 40, 58);
+    border-color: rgb(65, 81, 107);
+    color: rgb(199, 211, 230);
+}
+
+[data-theme="dark"] .payment-option.active {
+    background: rgba(91, 145, 215, 0.18);
+    border-color: rgb(105, 155, 220);
+    color: rgb(164, 198, 244);
+}
+
+[data-theme="dark"] .bank-demo-info {
+    background: rgba(91, 145, 215, 0.10);
+    border-color: rgb(65, 81, 107);
+}
+
+[data-theme="dark"] .bank-demo-info h3 {
+    color: rgb(160, 194, 239);
+}
+
+[data-theme="dark"] .bank-demo-info p,
+[data-theme="dark"] .checkout-summary li,
+[data-theme="dark"] .summary-total {
+    color: rgb(187, 200, 220);
+}
+
+[data-theme="dark"] .checkout-summary ul {
+    border-color: rgb(65, 81, 107);
+}
+
+[data-theme="dark"] .summary-total strong {
+    color: rgb(157, 192, 239);
+}
+
+[data-theme="dark"] .demo-notice {
+    color: rgb(158, 173, 197);
+}
+
+[data-theme="dark"] .checkout-back {
+    color: rgb(145, 184, 237);
+}
+
+@media (max-width: 750px) {
+    .premium-checkout {
+        padding: 20px 5% 45px;
+    }
+
+    .checkout-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .checkout-heading h1 {
+        font-size: 26px;
+    }
+
+    .checkout-form-card,
+    .checkout-summary {
+        padding: 23px 19px;
+    }
+}
+
+@media (max-width: 420px) {
+    .payment-methods {
+        grid-template-columns: 1fr;
+    }
+
+    .card-details-row {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .summary-total {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}

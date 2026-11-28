@@ -1,0 +1,291 @@
+
+.sentence-practice-page {
+  width: 100%;
+  max-width: 950px;
+  margin: 0 auto;
+  padding: 35px 24px 60px;
+  text-align: center;
+}
+
+.practice-back {
+  display: block;
+  padding: 10px 16px;
+  background: rgb(239, 246, 255);
+  color: rgb(47, 111, 204);
+  border: 1px solid rgb(220, 230, 245);
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.practice-label {
+  margin-top: 38px;
+  color: rgb(47, 111, 204);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.sentence-practice-page > h1 {
+  color: rgb(38, 54, 82);
+  font-size: 36px;
+  margin: 12px 0;
+}
+
+.practice-intro {
+  color: rgb(91, 108, 132);
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.practice-card,
+.practice-result {
+  width: 100%;
+  max-width: 650px;
+  margin: 35px auto;
+  padding: 35px;
+  background: rgb(239, 246, 255);
+  border: 1px solid rgb(220, 230, 245);
+  border-radius: 22px;
+  box-shadow: 0 10px 30px rgba(38, 54, 82, 0.07);
+}
+
+.practice-progress {
+  color: rgb(91, 108, 132);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.practice-progress-track {
+  width: 100%;
+  height: 8px;
+  margin: 15px 0 30px;
+  background: rgb(220, 230, 245);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.practice-progress-fill {
+  height: 100%;
+  background: rgb(47, 111, 204);
+  border-radius: 10px;
+  transition: width 0.3s ease;
+}
+
+.practice-instruction {
+  color: rgb(91, 108, 132);
+  font-size: 14px;
+}
+
+.practice-card > h2 {
+  color: rgb(38, 54, 82);
+  font-size: 29px;
+  line-height: 1.6;
+  margin: 18px 0 8px;
+}
+
+.practice-pronunciation {
+  color: rgb(91, 108, 132);
+  font-size: 15px;
+  margin-bottom: 28px;
+}
+
+.practice-options {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.practice-options button {
+  padding: 15px;
+  background: rgb(255, 255, 255);
+  color: rgb(38, 54, 82);
+  border: 1px solid rgb(220, 230, 245);
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.2s ease;
+}
+
+.practice-options button:hover:not(:disabled) {
+  border-color: rgb(47, 111, 204);
+  background: rgb(216, 232, 255);
+}
+
+.practice-options button:disabled {
+  cursor: default;
+}
+
+.practice-options button.correct {
+  background: rgb(229, 239, 226);
+  border-color: rgb(55, 105, 61);
+  color: rgb(55, 105, 61);
+}
+
+.practice-options button.incorrect {
+  background: rgb(246, 229, 225);
+  border-color: rgb(155, 55, 48);
+  color: rgb(155, 55, 48);
+}
+
+.practice-feedback {
+  margin-top: 25px;
+}
+
+.practice-feedback p {
+  color: rgb(38, 54, 82);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.practice-feedback button,
+.practice-result button {
+  margin-top: 15px;
+  padding: 12px 22px;
+  background: rgb(47, 111, 204);
+  color: rgb(255, 255, 255);
+  border: none;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.practice-feedback button:hover,
+.practice-result button:hover {
+  background: rgb(28, 78, 155);
+}
+
+.practice-result h2 {
+  color: rgb(38, 54, 82);
+}
+
+.practice-result > p {
+  color: rgb(91, 108, 132);
+  line-height: 1.6;
+}
+
+.practice-result strong {
+  display: block;
+  margin: 18px 0;
+  color: rgb(47, 111, 204);
+  font-size: 42px;
+}
+
+@media (max-width: 600px) {
+  .sentence-practice-page {
+    padding: 22px 15px 40px;
+  }
+
+  .sentence-practice-page > h1 {
+    font-size: 29px;
+  }
+
+  .practice-card,
+  .practice-result {
+    padding: 25px 18px;
+  }
+
+  .practice-card > h2 {
+    font-size: 24px;
+  }
+
+  .practice-options {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* =================================
+   DARK MODE - SENTENCE PRACTICE
+================================= */
+
+html[data-theme="dark"] .sentence-practice-page {
+    color: rgb(240, 244, 252);
+}
+
+html[data-theme="dark"] .practice-back {
+    background: rgb(34, 46, 67);
+    color: rgb(130, 175, 255);
+    border-color: rgb(58, 75, 103);
+}
+
+html[data-theme="dark"] .practice-label {
+    color: rgb(130, 175, 255);
+}
+
+html[data-theme="dark"] .sentence-practice-page > h1 {
+    color: rgb(240, 244, 252);
+}
+
+html[data-theme="dark"] .practice-intro {
+    color: rgb(190, 203, 224);
+}
+
+/* Practice and result cards */
+
+html[data-theme="dark"] .practice-card,
+html[data-theme="dark"] .practice-result {
+    background: rgb(29, 41, 61);
+    border-color: rgb(58, 75, 103);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+html[data-theme="dark"] .practice-progress,
+html[data-theme="dark"] .practice-instruction,
+html[data-theme="dark"] .practice-pronunciation {
+    color: rgb(190, 203, 224);
+}
+
+html[data-theme="dark"] .practice-progress-track {
+    background: rgb(58, 75, 103);
+}
+
+html[data-theme="dark"] .practice-card > h2 {
+    color: rgb(240, 244, 252);
+}
+
+/* Answer options */
+
+html[data-theme="dark"] .practice-options button {
+    background: rgb(34, 46, 67);
+    color: rgb(225, 234, 248);
+    border-color: rgb(58, 75, 103);
+}
+
+html[data-theme="dark"] .practice-options button:hover:not(:disabled) {
+    background: rgb(43, 67, 105);
+    border-color: rgb(90, 155, 245);
+}
+
+html[data-theme="dark"] .practice-options button.correct {
+    background: rgb(32, 76, 57);
+    border-color: rgb(75, 165, 115);
+    color: rgb(190, 245, 210);
+}
+
+html[data-theme="dark"] .practice-options button.incorrect {
+    background: rgb(91, 43, 49);
+    border-color: rgb(210, 105, 105);
+    color: rgb(255, 205, 205);
+}
+
+/* Feedback */
+
+html[data-theme="dark"] .practice-feedback p {
+    color: rgb(225, 234, 248);
+}
+
+/* Results */
+
+html[data-theme="dark"] .practice-result h2 {
+    color: rgb(240, 244, 252);
+}
+
+html[data-theme="dark"] .practice-result > p {
+    color: rgb(190, 203, 224);
+}
+
+html[data-theme="dark"] .practice-result strong {
+    color: rgb(130, 175, 255);
+}

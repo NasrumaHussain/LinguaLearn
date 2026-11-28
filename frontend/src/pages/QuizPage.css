@@ -1,0 +1,203 @@
+
+.quiz-page {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 30px 24px;
+  text-align: center;
+}
+
+.quiz-back {
+  display: block;
+  padding: 10px 16px;
+  background-color: rgb(255, 255, 255);
+  color: rgb(38, 54, 82);
+  border: 1px solid rgb(220, 230, 245);
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.quiz-label {
+  margin-top: 35px;
+  color: rgb(47, 111, 204);
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.quiz-page > h1 {
+  color: rgb(38, 54, 82);
+  font-size: 36px;
+}
+
+.quiz-card {
+  max-width: 520px;
+  margin: 30px auto;
+  padding: 30px 24px;
+  background: rgb(239, 246, 255);
+  border: 1px solid rgb(220, 230, 245);
+  border-radius: 20px;
+}
+
+.quiz-card > h2 {
+  color: rgb(38, 54, 82);
+  line-height: 1.5;
+}
+
+.quiz-options {
+  display: grid;
+  gap: 12px;
+  margin: 25px 0;
+}
+
+.quiz-option {
+  padding: 14px;
+  background-color: rgb(255, 255, 255);
+  color: rgb(38, 54, 82);
+  border: 1px solid rgb(220, 230, 245);
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.quiz-option.selected {
+  background-color: rgb(216, 232, 255);
+  border: 2px solid rgb(47, 111, 204);
+}
+
+.quiz-submit,
+.quiz-card > button {
+  padding: 12px 20px;
+  background-color: rgb(47, 111, 204);
+  color: rgb(255, 255, 255);
+  border: none;
+  border-radius: 9px;
+  cursor: pointer;
+}
+
+.quiz-submit:hover,
+.quiz-card > button:hover {
+  background-color: rgb(28, 78, 155);
+}
+
+.quiz-submit:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+@media (max-width: 600px) {
+  .quiz-page {
+    padding: 20px 14px;
+  }
+}
+
+.quiz-option.correct {
+  background: rgb(225, 241, 232);
+  border-color: rgb(66, 145, 103);
+  color: rgb(38, 88, 61);
+}
+
+.quiz-option.incorrect {
+  background: rgb(255, 235, 235);
+  border-color: rgb(210, 91, 91);
+  color: rgb(145, 48, 48);
+}
+
+.quiz-option:disabled {
+  cursor: default;
+  opacity: 1;
+}
+
+.quiz-feedback {
+  margin: 18px 0;
+  font-weight: 600;
+  text-align: center;
+  color: rgb(38, 54, 82);
+}
+
+.quiz-results {
+  text-align: center;
+}
+
+.quiz-score {
+  font-size: 38px;
+  font-weight: bold;
+  color: rgb(47, 111, 204);
+  margin: 20px 0 5px;
+}
+
+.quiz-back:focus-visible,
+.quiz-option:focus-visible,
+.quiz-submit:focus-visible,
+.quiz-card > button:focus-visible {
+  outline: 3px solid rgb(47, 111, 204);
+  outline-offset: 3px;
+}
+
+
+/* =================================
+   DARK MODE - QUIZ PAGE
+================================= */
+
+html[data-theme="dark"] .quiz-page > h1 {
+    color: rgb(240, 244, 252);
+}
+
+html[data-theme="dark"] .quiz-label {
+    color: rgb(130, 175, 255);
+}
+
+/* Back button */
+
+html[data-theme="dark"] .quiz-back {
+    background: rgb(34, 46, 67);
+    color: rgb(225, 234, 248);
+    border-color: rgb(58, 75, 103);
+}
+
+/* Quiz card */
+
+html[data-theme="dark"] .quiz-card {
+    background: rgb(29, 41, 61);
+    border-color: rgb(58, 75, 103);
+}
+
+html[data-theme="dark"] .quiz-card > h2 {
+    color: rgb(240, 244, 252);
+}
+
+/* Answer options */
+
+html[data-theme="dark"] .quiz-option {
+    background: rgb(34, 46, 67);
+    color: rgb(225, 234, 248);
+    border-color: rgb(58, 75, 103);
+}
+
+html[data-theme="dark"] .quiz-option.selected {
+    background: rgb(43, 67, 105);
+    border-color: rgb(90, 155, 245);
+    color: rgb(240, 244, 252);
+}
+
+/* Correct and incorrect answers */
+
+html[data-theme="dark"] .quiz-option.correct {
+    background: rgb(32, 76, 57);
+    border-color: rgb(75, 165, 115);
+    color: rgb(190, 245, 210);
+}
+
+html[data-theme="dark"] .quiz-option.incorrect {
+    background: rgb(91, 43, 49);
+    border-color: rgb(210, 105, 105);
+    color: rgb(255, 205, 205);
+}
+
+/* Feedback and results */
+
+html[data-theme="dark"] .quiz-feedback {
+    color: rgb(225, 234, 248);
+}
+
+html[data-theme="dark"] .quiz-score {
+    color: rgb(130, 175, 255);
+}

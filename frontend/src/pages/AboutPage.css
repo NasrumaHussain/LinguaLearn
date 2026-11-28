@@ -1,0 +1,566 @@
+
+.about-page {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 30px 20px 60px;
+    color: rgb(38, 54, 82);
+    text-align: left;
+}
+
+.about-back-button {
+    background: transparent;
+    border: none;
+    color: rgb(47, 111, 204);
+    font-size: 14px;
+    cursor: pointer;
+    margin-bottom: 25px;
+}
+
+.about-back-button:hover {
+    color: rgb(30, 78, 155);
+}
+
+.about-hero {
+    padding: 55px 35px;
+    border-radius: 20px;
+    background: linear-gradient(
+        120deg,
+        rgb(35, 105, 226),
+        rgb(76, 158, 250)
+    );
+    color: rgb(255, 255, 255);
+    text-align: center;
+}
+
+.about-icon {
+    display: block;
+    font-size: 42px;
+    margin-bottom: 12px;
+}
+
+.about-eyebrow {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: rgb(220, 235, 255);
+}
+
+.about-hero h1 {
+    max-width: 650px;
+    margin: 14px auto;
+    font-size: 34px;
+    line-height: 1.3;
+}
+
+.about-hero-description {
+    max-width: 620px;
+    margin: 0 auto;
+    color: rgb(235, 244, 255);
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.about-introduction {
+    padding: 38px 12px 20px;
+}
+
+.about-section-label {
+    color: rgb(65, 115, 190);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.about-introduction h2,
+.about-section-heading h2,
+.about-approach h2 {
+    margin: 10px 0;
+    font-size: 25px;
+    color: rgb(38, 54, 82);
+}
+
+.about-introduction p,
+.about-section-heading p,
+.about-approach p {
+    color: rgb(91, 108, 132);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.about-section {
+    margin-top: 30px;
+}
+
+.about-section-heading {
+    margin-bottom: 22px;
+}
+
+.about-section-heading p {
+    margin-top: 5px;
+}
+
+.about-features {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.about-feature-card {
+    padding: 23px 20px;
+    background: rgb(255, 255, 255);
+    border: 1px solid rgb(225, 233, 245);
+    border-radius: 15px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.about-feature-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 7px 18px rgba(45, 85, 145, 0.09);
+}
+
+.about-feature-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 45px;
+    height: 45px;
+    background: rgb(239, 246, 255);
+    border-radius: 12px;
+    font-size: 22px;
+}
+
+.about-feature-card h3 {
+    margin: 16px 0 8px;
+    color: rgb(38, 54, 82);
+    font-size: 16px;
+}
+
+.about-feature-card p {
+    margin: 0;
+    color: rgb(105, 120, 143);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.about-language-section {
+    padding: 28px;
+    background: rgb(248, 251, 255);
+    border: 1px solid rgb(225, 233, 245);
+    border-radius: 16px;
+}
+
+.about-languages {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 22px;
+}
+
+.about-language-item {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    padding: 12px 16px;
+    background: rgb(255, 255, 255);
+    border: 1px solid rgb(220, 232, 250);
+    border-radius: 10px;
+    color: rgb(47, 91, 155);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.about-language-item span:first-child {
+    font-size: 20px;
+}
+
+.about-approach {
+    margin-top: 35px;
+    padding: 30px;
+    background: rgb(239, 246, 255);
+    border-radius: 16px;
+}
+
+.about-approach p {
+    margin-bottom: 0;
+}
+
+.about-footer {
+    margin-top: 45px;
+    padding-top: 25px;
+    border-top: 1px solid rgb(225, 233, 245);
+    text-align: center;
+}
+
+.about-footer > span:first-child {
+    font-size: 26px;
+}
+
+.about-footer p {
+    margin: 10px 0 5px;
+    color: rgb(65, 115, 190);
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.about-footer-small {
+    color: rgb(120, 135, 157);
+    font-size: 12px;
+}
+
+@media (max-width: 750px) {
+    .about-features {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 550px) {
+    .about-page {
+        padding: 25px 12px 45px;
+    }
+
+    .about-hero {
+        padding: 40px 20px;
+    }
+
+    .about-hero h1 {
+        font-size: 26px;
+    }
+
+    .about-introduction {
+        padding: 30px 5px 15px;
+    }
+
+    .about-features {
+        grid-template-columns: 1fr;
+    }
+
+    .about-language-section,
+    .about-approach {
+        padding: 22px 18px;
+    }
+}
+
+/* =================================
+   DARK MODE - ABOUT PAGE
+================================= */
+
+html[data-theme="dark"] .about-page {
+    color: rgb(235, 241, 252);
+}
+
+html[data-theme="dark"] .about-section-label {
+    color: rgb(130, 175, 255);
+}
+
+html[data-theme="dark"] .about-introduction h2,
+html[data-theme="dark"] .about-section-heading h2,
+html[data-theme="dark"] .about-approach h2,
+html[data-theme="dark"] .about-feature-card h3 {
+    color: rgb(240, 244, 252);
+}
+
+html[data-theme="dark"] .about-introduction p,
+html[data-theme="dark"] .about-section-heading p,
+html[data-theme="dark"] .about-approach p {
+    color: rgb(190, 203, 224);
+}
+
+html[data-theme="dark"] .about-feature-card {
+    background: rgb(29, 41, 61);
+    border-color: rgb(58, 75, 103);
+}
+
+html[data-theme="dark"] .about-feature-card p {
+    color: rgb(190, 203, 224);
+}
+
+html[data-theme="dark"] .about-feature-icon {
+    background: rgb(43, 59, 85);
+}
+
+html[data-theme="dark"] .about-language-section {
+    background: rgb(26, 36, 54);
+    border-color: rgb(58, 75, 103);
+}
+
+html[data-theme="dark"] .about-language-item {
+    background: rgb(34, 46, 67);
+    border-color: rgb(58, 75, 103);
+    color: rgb(204, 220, 246);
+}
+
+html[data-theme="dark"] .about-approach {
+    background: rgb(34, 46, 67);
+}
+
+html[data-theme="dark"] .about-footer {
+    border-top-color: rgb(58, 75, 103);
+}
+
+html[data-theme="dark"] .about-footer p {
+    color: rgb(160, 195, 255);
+}
+
+html[data-theme="dark"] .about-footer-small {
+    color: rgb(170, 186, 210);
+}
+
+html[data-theme="dark"] .about-back-button {
+    color: rgb(130, 175, 255);
+}
+
+
+/* Contact and Support */
+
+.about-support {
+    margin: 55px 0;
+}
+
+.about-support-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    margin-top: 28px;
+    align-items: stretch;
+}
+
+.about-support-card {
+    background: rgb(255, 255, 255);
+    border: 1px solid rgb(230, 235, 245);
+    border-radius: 16px;
+    padding: 25px;
+    box-shadow: 0 5px 18px rgba(35, 55, 90, 0.05);
+}
+
+.about-support-card:first-child {
+    width: 100%;
+    padding: 8px 20px;
+    border-radius: 12px;
+}
+
+.about-support-card:first-child .about-support-icon {
+    font-size: 20px;
+}
+
+.about-support-card:first-child h3 {
+    margin: 3px 0;
+    font-size: 16px;
+}
+
+.about-support-card:first-child > p {
+    margin: 3px 0;
+    margin-top: 2px;
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+.about-support-card:first-child a {
+    margin-top: 0px;
+    font-size: 13px;
+}
+
+.about-support-card h3 {
+    color: rgb(38, 54, 82);
+    margin: 14px 0 8px;
+    font-size: 19px;
+}
+
+.about-support-card > p {
+    color: rgb(105, 119, 143);
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.about-support-card a {
+    display: inline-block;
+    margin-top: 8px;
+    color: rgb(55, 115, 210);
+    text-decoration: none;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+.about-support-card a:hover {
+    text-decoration: none;
+}
+
+
+/* FAQ */
+
+.about-faq {
+    margin-top: 18px;
+}
+
+.about-faq details {
+    border-bottom: 1px solid rgb(230, 235, 245);
+    padding: 13px 0;
+}
+
+.about-faq summary {
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: rgb(48, 66, 96);
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.about-faq summary::-webkit-details-marker {
+    display: none;
+}
+
+.about-faq summary::after {
+    content: "+";
+    font-size: 20px;
+    color: rgb(75, 125, 200);
+}
+
+.about-faq details[open] summary::after {
+    content: "−";
+}
+
+.about-faq details p {
+    color: rgb(105, 119, 143);
+    font-size: 13px;
+    line-height: 1.7;
+    margin: 10px 0 2px;
+}
+
+/* Feedback */
+
+.about-feedback-card {
+    grid-column: 1 / -1;
+}
+
+.about-feedback-card form {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin-top: 18px;
+}
+
+.about-feedback-card textarea {
+    width: 100%;
+    resize: vertical;
+    min-height: 110px;
+    padding: 13px;
+    border: 1px solid rgb(215, 224, 238);
+    border-radius: 10px;
+    font-family: inherit;
+    font-size: 14px;
+    color: rgb(38, 54, 82);
+    background: rgb(250, 252, 255);
+    outline: none;
+}
+
+.about-feedback-card textarea:focus {
+    border-color: rgb(90, 140, 220);
+}
+
+.about-feedback-card button {
+    align-self: flex-start;
+    padding: 11px 20px;
+    border: none;
+    border-radius: 9px;
+    background: rgb(65, 115, 190);
+    color: rgb(255, 255, 255);
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.about-feedback-card button:hover {
+    background: rgb(48, 95, 165);
+}
+
+/* Mobile */
+
+@media (max-width: 650px) {
+    .about-support-card:first-child {
+        max-width: 100%;
+    }
+
+    .about-feedback-card {
+        grid-column: auto;
+    }
+}
+
+/* Dark Mode */
+
+html[data-theme="dark"] .about-support-card {
+    background: rgb(29, 41, 61);
+    border-color: rgb(58, 75, 103);
+}
+
+html[data-theme="dark"] .about-support-card h3,
+html[data-theme="dark"] .about-faq summary {
+    color: rgb(240, 244, 252);
+}
+
+html[data-theme="dark"] .about-support-card > p,
+html[data-theme="dark"] .about-faq details p {
+    color: rgb(190, 203, 224);
+}
+
+html[data-theme="dark"] .about-faq details {
+    border-color: rgb(58, 75, 103);
+}
+
+html[data-theme="dark"] .about-feedback-card textarea {
+    background: rgb(34, 46, 67);
+    border-color: rgb(58, 75, 103);
+    color: rgb(240, 244, 252);
+}
+
+
+.feedback-success {
+    margin-top: 20px;
+    padding: 20px;
+    text-align: center;
+    background: rgb(235, 250, 242);
+    border: 1px solid rgb(183, 230, 201);
+    border-radius: 12px;
+}
+
+.feedback-success span {
+    font-size: 30px;
+}
+
+.feedback-success h4 {
+    margin: 10px 0;
+    color: rgb(35, 125, 75);
+    font-size: 17px;
+}
+
+.feedback-success p {
+    margin: 0;
+    color: rgb(65, 105, 80);
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.feedback-error {
+    margin-top: 12px;
+    color: rgb(190, 55, 55);
+    font-size: 14px;
+}
+
+html[data-theme="dark"] .feedback-success {
+    background: rgb(27, 65, 49);
+    border-color: rgb(55, 110, 78);
+}
+
+html[data-theme="dark"] .feedback-success h4 {
+    color: rgb(145, 225, 175);
+}
+
+html[data-theme="dark"] .feedback-success p {
+    color: rgb(195, 225, 205);
+}
+
+
+
+
