@@ -57,37 +57,49 @@ function App() {
 
     const [languages, setLanguages] = useState([]);
 
+    
     useEffect(() => {
         async function fetchLanguages() {
+            const flags = {
+                Korean: "🇰🇷",
+                Bangla: "🇧🇩",
+                Japanese: "🇯🇵",
+                Hindi: "🇮🇳",
+                "Chinese (Mandarin)": "🇨🇳",
+            };
+
             try {
                 const response = await fetch("http://localhost:5000/api/languages");
                 const data = await response.json();
 
-                if (data.success) {
-                    const flags = {
-                        Korean: "🇰🇷",
-                        Bangla: "🇧🇩",
-                        Japanese: "🇯🇵",
-                        Hindi: "🇮🇳",
-                        "Chinese (Mandarin)": "🇨🇳",
-                    };
-
-                    setLanguages(
-                        data.languages.map((language) => ({
-                            id: language.language_id,
-                            name: language.language_name,
-                            native: language.native_name,
-                            flag: flags[language.language_name] || "🌐",
-                        }))
-                    );
+                if (!response.ok || !data.success) {
+                    throw new Error("Could not fetch languages");
                 }
+
+                setLanguages(
+                    data.languages.map((language) => ({
+                        id: language.language_id,
+                        name: language.language_name,
+                        native: language.native_name,
+                        flag: flags[language.language_name] || "🌐",
+                    }))
+                );
             } catch (error) {
-                console.error("Error fetching languages:", error);
+                console.warn("Using demo language data:", error);
+
+                setLanguages([
+                    { id: 1, name: "Korean", native: "한국어", flag: "🇰🇷" },
+                    { id: 2, name: "Bangla", native: "বাংলা", flag: "🇧🇩" },
+                    { id: 3, name: "Japanese", native: "日本語", flag: "🇯🇵" },
+                    { id: 4, name: "Hindi", native: "हिन्दी", flag: "🇮🇳" },
+                    { id: 5, name: "Chinese (Mandarin)", native: "普通话", flag: "🇨🇳" },
+                ]);
             }
         }
 
         fetchLanguages();
     }, []);
+
 
     const [selectedLanguage, setSelectedLanguage] = useState(
         savedNavigation.selectedLanguage || ""
@@ -263,10 +275,26 @@ function App() {
         }
     });
 
+    
     const [currentUser, setCurrentUser] = useState(() => {
         const storedUser = localStorage.getItem("lingualearn-user");
-        return storedUser ? JSON.parse(storedUser) : null;
+
+        if (storedUser) {
+            return JSON.parse(storedUser);
+        }
+
+        // Temporary access for the GitHub Pages demo
+        if (window.location.hostname === "nasrumahussain.github.io") {
+            return {
+                user_id: 0,
+                full_name: "Demo User",
+                email: "demo@lingualearn.com"
+            };
+        }
+
+        return null;
     });
+
 
     useEffect(() => {
         if (!currentUser) return;
