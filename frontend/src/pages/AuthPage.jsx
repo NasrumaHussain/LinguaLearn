@@ -10,12 +10,48 @@ function AuthPage({ onLogin }) {
   const [message, setMessage] = useState("");
   const [loading, setLoading] = useState(false);
 
+  const isGitHubDemo =
+    window.location.hostname === "nasrumahussain.github.io";
+
   async function handleSubmit(event) {
     event.preventDefault();
     setMessage("");
     setLoading(true);
 
     try {
+      // GitHub Pages demonstration login
+      if (isGitHubDemo) {
+        if (isRegister) {
+          setMessage(
+            "Account creation is unavailable in demo mode. Please use the demo account."
+          );
+          return;
+        }
+
+        if (
+          email.trim().toLowerCase() === "demo@lingualearn.com" &&
+          password === "demo1234"
+        ) {
+          const demoUser = {
+            user_id: 0,
+            full_name: "Demo User",
+            email: "demo@lingualearn.com"
+          };
+
+          localStorage.setItem(
+            "lingualearn-user",
+            JSON.stringify(demoUser)
+          );
+
+          onLogin(demoUser);
+        } else {
+          setMessage("Invalid demo email or password. Please try again.");
+        }
+
+        return;
+      }
+
+      // Normal local backend authentication
       const endpoint = isRegister ? "register" : "login";
 
       const response = await fetch(
@@ -61,7 +97,6 @@ function AuthPage({ onLogin }) {
 
   return (
     <main className="auth-page">
-
       <div className="auth-card">
 
         <section className="auth-brand-panel">
@@ -89,7 +124,6 @@ function AuthPage({ onLogin }) {
         </section>
 
         <section className="auth-form-panel">
-
           <div className="auth-form-content">
 
             <p className="auth-form-label">
@@ -167,6 +201,14 @@ function AuthPage({ onLogin }) {
 
             </form>
 
+            {isGitHubDemo && !isRegister && (
+              <p className="auth-form-description">
+                Demo account: demo@lingualearn.com
+                <br />
+                Password: demo1234
+              </p>
+            )}
+
             <div className="auth-switch">
               {isRegister
                 ? "Already have an account?"
@@ -184,11 +226,9 @@ function AuthPage({ onLogin }) {
             </div>
 
           </div>
-
         </section>
 
       </div>
-
     </main>
   );
 }
