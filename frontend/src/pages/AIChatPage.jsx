@@ -1,5 +1,8 @@
+
 import { useState, useEffect, useRef } from "react";
 import "./AIChatPage.css";
+
+const API_URL = "https://lingualearn-backend-j8rh.onrender.com";
 
 const languages = [
     "Korean",
@@ -30,9 +33,14 @@ function AIChatPage() {
     });
 
     const [level, setLevel] = useState("Beginner");
-    const [messages, setMessages] = useState([]);
-    const [input, setInput] = useState("");
+    const [messages, setMessages] = useState(() => {
+        const saved = localStorage.getItem("lingualearn-ai-language") || "Korean";
+        return JSON.parse(
+            localStorage.getItem(`lingualearn-ai-chat-${saved}`) || "[]"
+        );
+    });
 
+    const [input, setInput] = useState("");
     const [loading, setLoading] = useState(false);
     const [historyLoading, setHistoryLoading] = useState(false);
     const [deleting, setDeleting] = useState(false);
@@ -49,6 +57,24 @@ function AIChatPage() {
         localStorage.setItem("lingualearn-ai-language", language);
     }, [language]);
 
+    // Save conversation separately for each language
+    useEffect(() => {
+        localStorage.setItem(
+            `lingualearn-ai-chat-${language}`,
+            JSON.stringify(messages)
+        );
+    }, [messages, language]);
+
+    // Load conversation when language changes
+    useEffect(() => {
+        const savedMessages = localStorage.getItem(
+            `lingualearn-ai-chat-${language}`
+        );
+
+        setMessages(savedMessages ? JSON.parse(savedMessages) : []);
+        setError("");
+    }, [language]);
+
     // Stop recording if the page is closed
     useEffect(() => {
         return () => {
@@ -57,57 +83,6 @@ function AIChatPage() {
             }
         };
     }, []);
-
-    // Load conversation for selected language
-    useEffect(() => {
-        let cancelled = false;
-
-        async function loadHistory() {
-            setMessages([]);
-            setError("");
-            setHistoryLoading(true);
-
-            try {
-                const token = localStorage.getItem("lingualearn-token");
-
-                const response = await fetch(
-                    `http://localhost:5000/api/ai/history/${encodeURIComponent(language)}`,
-                    {
-                        headers: {
-                            Authorization: `Bearer ${token}`
-                        }
-                    }
-                );
-
-                const data = await response.json();
-
-                if (!response.ok) {
-                    throw new Error(
-                        data.message || "Could not load conversation."
-                    );
-                }
-
-                if (!cancelled) {
-                    setMessages(data.messages || []);
-                }
-
-            } catch (err) {
-                if (!cancelled) {
-                    setError(err.message);
-                }
-            } finally {
-                if (!cancelled) {
-                    setHistoryLoading(false);
-                }
-            }
-        }
-
-        loadHistory();
-
-        return () => {
-            cancelled = true;
-        };
-    }, [language]);
 
     // Start voice recognition
     function handleVoiceInput() {
@@ -168,21 +143,18 @@ function AIChatPage() {
         }
     }
 
-    // Send conversation to AI
+    // Send conversation to online AI server
     async function sendToAI(conversation) {
         setLoading(true);
         setError("");
 
         try {
-            const token = localStorage.getItem("lingualearn-token");
-
             const response = await fetch(
-                "http://localhost:5000/api/ai/chat",
+                `${API_URL}/api/ai/chat`,
                 {
                     method: "POST",
                     headers: {
-                        "Content-Type": "application/json",
-                        Authorization: `Bearer ${token}`
+                        "Content-Type": "application/json"
                     },
                     body: JSON.stringify({
                         language,
@@ -209,7 +181,11 @@ function AIChatPage() {
             ]);
 
         } catch (err) {
-            setError(err.message);
+            setError(
+                err.message === "Failed to fetch"
+                    ? "Could not connect to the AI tutor. Please try again."
+                    : err.message
+            );
         } finally {
             setLoading(false);
         }
@@ -254,46 +230,22 @@ function AIChatPage() {
         }
     }
 
-    // Delete current language conversation
-    async function handleNewChat() {
+    // Start a new chat for the selected language
+    function handleNewChat() {
         const confirmed = window.confirm(
             `Are you sure you want to delete your ${language} chat history?`
         );
 
         if (!confirmed) return;
 
-        try {
-            setDeleting(true);
-            setError("");
+        setDeleting(true);
+        setError("");
+        setMessages([]);
+        setInput("");
 
-            const token = localStorage.getItem("lingualearn-token");
+        localStorage.removeItem(`lingualearn-ai-chat-${language}`);
 
-            const response = await fetch(
-                `http://localhost:5000/api/ai/history/${encodeURIComponent(language)}`,
-                {
-                    method: "DELETE",
-                    headers: {
-                        Authorization: `Bearer ${token}`
-                    }
-                }
-            );
-
-            const data = await response.json();
-
-            if (!response.ok) {
-                throw new Error(
-                    data.message || "Could not delete conversation."
-                );
-            }
-
-            setMessages([]);
-            setInput("");
-
-        } catch (err) {
-            setError(err.message);
-        } finally {
-            setDeleting(false);
-        }
+        setDeleting(false);
     }
 
     return (
