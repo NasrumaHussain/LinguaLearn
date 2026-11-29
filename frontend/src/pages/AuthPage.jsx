@@ -181,34 +181,40 @@ function AuthPage({ onLogin }) {
                 />
               </div>
 
-              {message && (
-                <p className="auth-message" role="status">
-                  {message}
-                </p>
-              )}
+              {isGitHubDemo && !isRegister && (
+                  <p
+                    className="auth-form-description"
+                    style={{
+                      marginTop: "20px",
+                      marginBottom: "24px",
+                      lineHeight: "1.8"
+                    }}
+                  >
+                    Demo account: demo@lingualearn.com
+                    <br />
+                    Password: demo1234
+                  </p>
+                )}
 
-              <button
-                className="auth-submit-button"
-                type="submit"
-                disabled={loading}
-              >
-                {loading
-                  ? "Please wait..."
-                  : isRegister
-                    ? "Create Account"
-                    : "Log In"}
-              </button>
-
-            </form>
-
-            {isGitHubDemo && !isRegister && (
-              <p className="auth-form-description">
-                Demo account: demo@lingualearn.com
-                <br />
-                Password: demo1234
+            {message && (
+              <p className="auth-message" role="status">
+                {message}
               </p>
             )}
 
+            <button
+              className="auth-submit-button"
+              type="submit"
+              disabled={loading}
+            >
+              {loading
+                ? "Please wait..."
+                : isRegister
+                  ? "Create Account"
+                  : "Log In"}
+            </button>
+
+            </form>
             <div className="auth-switch">
               {isRegister
                 ? "Already have an account?"

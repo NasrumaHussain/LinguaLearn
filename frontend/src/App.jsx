@@ -282,16 +282,6 @@ function App() {
         if (storedUser) {
             return JSON.parse(storedUser);
         }
-
-        // Temporary access for the GitHub Pages demo
-        if (window.location.hostname === "nasrumahussain.github.io") {
-            return {
-                user_id: 0,
-                full_name: "Demo User",
-                email: "demo@lingualearn.com"
-            };
-        }
-
         return null;
     });
 
